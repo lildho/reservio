@@ -43,6 +43,8 @@ Detail lengkap ada di [`docs/local-development.md`](docs/local-development.md) ย
 | `npm run db:push` | `supabase db push --remote --include-seed` |
 | `npm run db:types` | Regenerasi `types/database.ts` dari project yang di-link |
 
+Menjalankan di laptop Windows lain dari file zip: lihat [`PANDUAN-WINDOWS.md`](PANDUAN-WINDOWS.md).
+
 ## Akun demo dan skenario demo
 
 Siapkan satu akun User (registrasi biasa di `/register`) dan satu akun Admin (registrasi lalu promosi, langkah 5 di atas). Simpan password di luar repository. Akun `rls-*@reservio.test` hanya untuk test otomatis. Urutan demo end-to-end ada di [`docs/local-development.md`](docs/local-development.md) ยง7.
