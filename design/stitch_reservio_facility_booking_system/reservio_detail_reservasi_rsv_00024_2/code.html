@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "surface-bright": "#f9f9ff",
+          "border": "#E5E7EB",
+          "on-primary-fixed-variant": "#003ea8",
+          "surface-container": "#e9edff",
+          "on-primary-fixed": "#00174b",
+          "secondary-fixed": "#d3e4fe",
+          "on-tertiary-container": "#ffede6",
+          "on-error-container": "#93000a",
+          "secondary-container": "#d0e1fb",
+          "status-danger": "#DC2626",
+          "app-bg": "#F8FAFC",
+          "surface-variant": "#dce2f7",
+          "surface-tint": "#0053db",
+          "inverse-primary": "#b4c5ff",
+          "on-background": "#141b2b",
+          "outline": "#737686",
+          "surface-container-lowest": "#ffffff",
+          "tertiary": "#943700",
+          "surface-container-high": "#e1e8fd",
+          "surface-container-highest": "#dce2f7",
+          "error-container": "#ffdad6",
+          "primary": "#004ac6",
+          "on-tertiary": "#ffffff",
+          "primary-fixed-dim": "#b4c5ff",
+          "on-primary-container": "#eeefff",
+          "secondary": "#505f76",
+          "on-secondary": "#ffffff",
+          "on-surface-variant": "#434655",
+          "inverse-surface": "#293040",
+          "surface-container-low": "#f1f3ff",
+          "on-secondary-fixed": "#0b1c30",
+          "on-error": "#ffffff",
+          "status-success": "#16A34A",
+          "error": "#ba1a1a",
+          "on-surface": "#141b2b",
+          "on-secondary-fixed-variant": "#38485d",
+          "on-tertiary-fixed": "#360f00",
+          "outline-variant": "#c3c6d7",
+          "inverse-on-surface": "#edf0ff",
+          "tertiary-fixed": "#ffdbcd",
+          "text-secondary": "#64748B",
+          "background": "#f9f9ff",
+          "primary-container": "#2563eb",
+          "on-primary": "#ffffff",
+          "status-warning": "#D97706",
+          "text-primary": "#111827",
+          "primary-fixed": "#dbe1ff",
+          "surface": "#FFFFFF",
+          "tertiary-container": "#bc4800",
+          "secondary-fixed-dim": "#b7c8e1",
+          "tertiary-fixed-dim": "#ffb596",
+          "surface-dim": "#d3daef",
+          "on-secondary-container": "#54647a",
+          "status-neutral": "#64748B",
+          "on-tertiary-fixed-variant": "#7d2d00"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "space-xs": "0.25rem",
+          "gutter-mobile": "1rem",
+          "margin": "2rem",
+          "space-md": "1rem",
+          "margin-mobile": "1rem",
+          "space-xl": "2rem",
+          "gutter": "1.5rem",
+          "space-lg": "1.5rem"
+        },
+        "fontFamily": {
+          "label-md": ["Inter"],
+          "label-lg": ["Inter"],
+          "body-sm": ["Inter"],
+          "body-lg": ["Inter"],
+          "headline-sm": ["Inter"],
+          "headline-lg": ["Inter"],
+          "headline-md": ["Inter"],
+          "body-md": ["Inter"],
+          "label-sm": ["Inter"],
+          "display": ["Inter"],
+          "headline-lg-mobile": ["Inter"]
+        },
+        "fontSize": {
+          "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+          "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+          "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+          "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+          "headline-lg": ["30px", {"lineHeight": "38px", "fontWeight": "600"}],
+          "headline-md": ["22px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "label-sm": ["11px", {"lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+          "display": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+          "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+        }
+      }
+    }
+  };</script></head><body class="bg-app-bg font-body-md text-text-primary antialiased min-h-screen"><aside class="fixed left-0 top-0 h-screen w-[248px] bg-surface border-r border-border z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-[72px] px-space-lg flex items-center border-b border-border/60"><img alt="Reservio official logo horizontal lockup with blue doorway symbol and lowercase text" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCZIvGL6yeBMYx1MV_E6UPjX3k5qnYVUgmsb_856M1pcyW5P69uEaWHFF3ab1cs5Kw42-Egk37emsEZ9Qa6J5liGeRHKfLLC3mkEftjLhcepXnOI58GmQfOlaY67dHtzUO6o4dIcNiGDNw3MIxekipWys0_4Y4vAR6yNYJ05kjBqqOuCs77Cysp7v1hRQB79fAIevr5QpO-4FmZDN0DthmsC6_yMPt_f9yn7__8Ilbo"/><span class="ml-space-sm font-headline-sm text-headline-sm text-text-primary tracking-tight font-semibold">Reservio</span></div><div class="px-space-md py-space-sm"><div class="px-space-sm py-space-xs font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Menu Utama</div></div><nav class="flex flex-col gap-1 px-space-sm" data-active-classes="bg-surface-container-low text-primary-container font-medium"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-text-secondary hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="ringkasan" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">dashboard</span><span class="font-label-lg text-label-lg">Ringkasan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-text-secondary hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="jelajahi-ruangan" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">meeting_room</span><span class="font-label-lg text-label-lg">Jelajahi Ruangan</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-text-secondary hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="reservasi-saya" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span class="font-label-lg text-label-lg">Reservasi Saya</span></div></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-text-secondary hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="notifikasi" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="font-label-lg text-label-lg">Notifikasi</span></div><span class="w-5 h-5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center font-medium">2</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-text-secondary hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="profil" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">person</span><span class="font-label-lg text-label-lg">Profil</span></div></a></nav></div><div class="p-space-md border-t border-border"><div class="flex items-center justify-between p-space-xs rounded-xl bg-surface-bright border border-border/80"><div class="flex items-center gap-space-sm min-w-0"><div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-primary-container font-label-md text-label-md font-semibold shrink-0">RP</div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-text-primary truncate font-medium">Ridho Pratama</span><span class="font-label-sm text-label-sm text-text-secondary truncate">Pengguna Sivitas</span></div></div><a class="p-space-xs rounded-lg text-text-secondary hover:bg-surface-container hover:text-status-danger transition-colors shrink-0 flex items-center justify-center" data-path="keluar" href="#" title="Keluar"><span class="material-symbols-outlined text-[18px]">logout</span></a></div></div></aside><div class="pl-[248px] flex flex-col min-h-screen"><header class="fixed top-0 left-[248px] right-0 h-[72px] bg-surface/95 backdrop-blur-md border-b border-border z-40 flex items-center justify-between px-space-xl"><div class="flex items-center gap-space-sm"><img alt="Reservio official logo horizontal lockup with blue doorway symbol and lowercase text" class="h-8 w-auto object-contain md:hidden" src="https://lh3.googleusercontent.com/aida/ALJJyrCZIvGL6yeBMYx1MV_E6UPjX3k5qnYVUgmsb_856M1pcyW5P69uEaWHFF3ab1cs5Kw42-Egk37emsEZ9Qa6J5liGeRHKfLLC3mkEftjLhcepXnOI58GmQfOlaY67dHtzUO6o4dIcNiGDNw3MIxekipWys0_4Y4vAR6yNYJ05kjBqqOuCs77Cysp7v1hRQB79fAIevr5QpO-4FmZDN0DthmsC6_yMPt_f9yn7__8Ilbo"/><nav class="flex items-center gap-space-xs font-label-lg text-label-lg"><span class="text-text-secondary">Dashboard</span><span class="text-outline-variant font-body-sm text-body-sm">/</span><span class="text-text-primary font-medium">Ringkasan</span></nav></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-bright border border-border text-text-secondary font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px] text-text-secondary">schedule</span><span>Asia/Jakarta (WIB)</span></div><button class="relative p-space-sm rounded-full text-text-secondary hover:bg-surface-container-low hover:text-text-primary transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="flex items-center gap-space-sm pl-space-xs border-l border-border"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden sm:flex flex-col text-left"><span class="font-label-md text-label-md text-text-primary font-medium leading-none">Ridho Pratama</span><span class="font-label-sm text-label-sm text-text-secondary leading-none mt-1">Online</span></div></div></div></header><main class="w-full pt-[72px] bg-app-bg flex-1"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1440px] mx-auto px-space-xl py-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-text-secondary hover:text-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:-translate-x-0.5">arrow_back</span>
+<span>Kembali ke Reservasi Saya</span>
+</a>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-md">
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Detail Reservasi</h1>
+<span class="px-space-md py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm tracking-wide">RSV-00024</span>
+<span class="inline-flex items-center gap-1.5 px-space-md py-1 rounded-full bg-tertiary-fixed text-status-warning font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-status-warning animate-pulse"></span>
+          Menunggu Persetujuan
+        </span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center justify-center gap-space-xs h-[40px] px-space-lg rounded-xl bg-surface text-status-danger shadow-sm hover:bg-error-container/40 active:scale-[0.99] transition-all font-label-lg text-label-lg cursor-pointer" id="btn-cancel-trigger" type="button">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+<span>Batalkan Reservasi</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start mt-space-xs">
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<section class="bg-surface rounded-xl shadow-sm overflow-hidden">
+<div class="w-full h-[280px] bg-surface-container-low overflow-hidden">
+<img alt="Ruang Rapat 01" class="w-full h-full object-cover object-center" src="https://lh3.googleusercontent.com/aida/ALJJyrD3SbTpmdxNTDQoba0opSripsRgUkYrVleBRqYflZz7hUgZtudim_s4EyoTtYFkLgU_zo6kahIGXCQxG1RSqgeshyidfvzoiyv2dIVKZFH4ZAUR1GBkwJt3pSkP1DEW5ztMP88oL9Ic7nvhTm4sOEU9FGCgjKGjkX5A3elztSi8bgwHuH0aXOPq8-yBCbgc6Jwh_-6FGYt2wn1T7b88vrqot3s2kLnjUkMfR6lS71uL"/>
+</div>
+<div class="p-space-xl flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-text-primary">Ruang Rapat 01</h2>
+<div class="flex items-center gap-1.5 mt-1 text-text-secondary font-body-md text-body-md">
+<span class="material-symbols-outlined text-[18px] text-primary-container">location_on</span>
+<span>Gedung Utama, Lantai 2</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-sm">
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Tanggal Penggunaan</span>
+<div class="flex items-center gap-space-xs text-text-primary font-label-lg text-label-lg mt-0.5">
+<span class="material-symbols-outlined text-[18px] text-primary-container">calendar_today</span>
+<span>24 Okt 2024</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Waktu &amp; Durasi</span>
+<div class="flex items-center gap-space-xs text-text-primary font-label-lg text-label-lg mt-0.5">
+<span class="material-symbols-outlined text-[18px] text-primary-container">schedule</span>
+<span>09:00 - 11:30 WIB</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-secondary pl-6">(2,5 Jam)</span>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Jumlah Peserta</span>
+<div class="flex items-center gap-space-xs text-text-primary font-label-lg text-label-lg mt-0.5">
+<span class="material-symbols-outlined text-[18px] text-primary-container">group</span>
+<span>12 orang</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Tanggal Pengajuan</span>
+<div class="flex items-center gap-space-xs text-text-primary font-label-lg text-label-lg mt-0.5">
+<span class="material-symbols-outlined text-[18px] text-primary-container">history</span>
+<span>22 Okt 2024</span>
+</div>
+<span class="font-body-sm text-body-sm text-text-secondary pl-6">08:30 WIB</span>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface rounded-xl shadow-sm p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Rincian Agenda &amp; Keperluan</h3>
+</div>
+<div class="bg-surface-container-low/60 rounded-xl p-space-lg">
+<p class="font-body-lg text-body-lg text-text-primary leading-relaxed">
+              Rapat koordinasi dan sinkronisasi kurikulum berbasis proyek semester ganjil 2024/2025 bersama perwakilan program studi.
+            </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-lg">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Unit Pengusul</span>
+<span class="font-label-lg text-label-lg text-text-primary">Departemen Informatika &amp; Sistem Informasi</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Pemohon</span>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-lg text-label-lg text-text-primary">Ridho Pratama</span>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-surface rounded-xl shadow-sm p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">timeline</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Riwayat Status Reservasi</h3>
+</div>
+<div class="relative flex flex-col gap-space-lg pl-2">
+<div class="absolute left-[19px] top-3 bottom-6 w-0.5 bg-surface-container-high"></div>
+<div class="relative flex items-start gap-space-md">
+<div class="relative z-10 w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="font-label-lg text-label-lg text-text-primary">Permintaan Dibuat</span>
+<span class="font-label-sm text-label-sm text-text-secondary">22 Okt 2024, 08:30 WIB</span>
+</div>
+<p class="font-body-md text-body-md text-text-secondary">
+                  Formulir reservasi berhasil diajukan oleh pemohon
+                </p>
+</div>
+</div>
+<div class="relative flex items-start gap-space-md">
+<div class="relative z-10 w-6 h-6 rounded-full bg-tertiary-fixed text-status-warning flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-status-warning animate-pulse"></span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="font-label-lg text-label-lg text-text-primary">Menunggu Persetujuan</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-status-warning font-label-sm text-label-sm">Dalam proses</span>
+</div>
+<p class="font-body-md text-body-md text-text-secondary">
+                  Pengajuan sedang dievaluasi oleh admin pengelola fasilitas
+                </p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-lg">
+<section class="bg-surface rounded-xl shadow-sm p-space-xl flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-tertiary-fixed flex items-center justify-center text-status-warning shrink-0">
+<span class="material-symbols-outlined text-[20px]">lock_clock</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Status Slot &amp; Verifikasi</h3>
+</div>
+</div>
+<p class="font-body-md text-body-md text-text-secondary leading-relaxed">
+            Slot waktu <span class="text-text-primary font-medium">09:00 - 11:30 WIB</span> pada tanggal <span class="text-text-primary font-medium">24 Okt 2024</span> dikunci sementara untuk Anda selama proses peninjauan berlangsung.
+          </p>
+<div class="bg-surface-container-low rounded-xl p-space-md flex items-center justify-between gap-space-sm mt-space-xs">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-sm text-label-sm text-text-secondary uppercase tracking-wider">Estimasi Persetujuan</span>
+<span class="font-label-lg text-label-lg text-primary-container">1-2 jam kerja</span>
+</div>
+<svg class="w-10 h-10 text-primary-container shrink-0" viewbox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-opacity="0.15" stroke-width="3"></circle>
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-dasharray="94.2" stroke-dashoffset="35" stroke-linecap="round" stroke-width="3" transform="rotate(-90 18 18)"></circle>
+</svg>
+</div>
+</section>
+<section class="bg-surface-container-low rounded-xl p-space-xl flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-lg bg-surface flex items-center justify-center text-primary-container shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[20px]">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Kontak &amp; Bantuan Gedung</h3>
+</div>
+<div class="flex flex-col gap-space-sm mt-space-xs">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-text-secondary mt-0.5">apartment</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-text-primary">Pengelola Gedung Utama, Lt. 1 / Ext. 104</span>
+</div>
+</div>
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-text-secondary mt-0.5">schedule</span>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-text-secondary">Senin - Jumat, 07:30 - 17:00 WIB</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/40 backdrop-blur-sm p-space-md" id="cancel-modal">
+<div class="bg-surface rounded-xl shadow-xl max-w-md w-full p-space-xl flex flex-col gap-space-lg">
+<div class="flex items-start gap-space-md">
+<div class="w-10 h-10 rounded-full bg-error-container text-status-danger flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">warning</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Batalkan Reservasi?</h3>
+<p class="font-body-md text-body-md text-text-secondary">
+            Apakah Anda yakin ingin membatalkan pengajuan reservasi <span class="font-medium text-text-primary">RSV-00024</span> untuk <span class="font-medium text-text-primary">Ruang Rapat 01</span>? Slot waktu akan dilepaskan kembali.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-end gap-space-sm">
+<button class="h-[40px] px-space-lg rounded-xl bg-surface-container-low text-text-primary hover:bg-surface-container font-label-lg text-label-lg transition-colors cursor-pointer" id="btn-cancel-close" type="button">
+          Kembali
+        </button>
+<button class="h-[40px] px-space-lg rounded-xl bg-status-danger text-on-error hover:opacity-90 active:scale-[0.99] font-label-lg text-label-lg transition-all cursor-pointer" id="btn-cancel-confirm" type="button">
+          Ya, Batalkan
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function () {
+    const triggerBtn = document.getElementById('btn-cancel-trigger');
+    const modal = document.getElementById('cancel-modal');
+    const closeBtn = document.getElementById('btn-cancel-close');
+    const confirmBtn = document.getElementById('btn-cancel-confirm');
+
+    if (!triggerBtn || !modal) return;
+
+    function openModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    triggerBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) closeModal();
+    });
+
+    confirmBtn.addEventListener('click', function () {
+      confirmBtn.textContent = 'Membatalkan...';
+      confirmBtn.disabled = true;
+      setTimeout(function () {
+        closeModal();
+        triggerBtn.disabled = true;
+        triggerBtn.classList.add('opacity-50', 'pointer-events-none');
+        triggerBtn.innerHTML = '<span class="material-symbols-outlined text-[18px]">block</span><span>Dibatalkan</span>';
+      }, 450);
+    });
+  })();
+</script></main></div></body></html>

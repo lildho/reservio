@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed-variant":"#38485d","status-danger":"#DC2626","surface-container-high":"#e1e8fd","on-tertiary-fixed":"#360f00","on-secondary-container":"#54647a","on-secondary":"#ffffff","surface-container-highest":"#dce2f7","on-background":"#141b2b","on-primary-fixed":"#00174b","border":"#E5E7EB","on-secondary-fixed":"#0b1c30","status-neutral":"#64748B","primary-container":"#2563eb","secondary":"#505f76","secondary-container":"#d0e1fb","tertiary-fixed-dim":"#ffb596","on-surface-variant":"#434655","text-primary":"#111827","error-container":"#ffdad6","on-surface":"#141b2b","on-primary":"#ffffff","on-tertiary-container":"#ffede6","status-warning":"#D97706","status-success":"#16A34A","on-tertiary":"#ffffff","tertiary-fixed":"#ffdbcd","secondary-fixed":"#d3e4fe","surface-container-lowest":"#ffffff","error":"#ba1a1a","app-bg":"#F8FAFC","surface-dim":"#d3daef","background":"#f9f9ff","outline-variant":"#c3c6d7","primary-fixed":"#dbe1ff","on-error-container":"#93000a","surface-bright":"#f9f9ff","surface-container-low":"#f1f3ff","primary":"#004ac6","tertiary-container":"#bc4800","outline":"#737686","inverse-surface":"#293040","surface-variant":"#dce2f7","on-primary-fixed-variant":"#003ea8","on-tertiary-fixed-variant":"#7d2d00","surface-tint":"#0053db","secondary-fixed-dim":"#b7c8e1","inverse-on-surface":"#edf0ff","inverse-primary":"#b4c5ff","on-error":"#ffffff","text-secondary":"#64748B","primary-fixed-dim":"#b4c5ff","on-primary-container":"#eeefff","surface":"#FFFFFF","tertiary":"#943700","surface-container":"#e9edff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-xs":"0.25rem","space-lg":"1.5rem","gutter-mobile":"1rem","space-xl":"2rem","margin-mobile":"1rem",gutter:"1.5rem","space-md":"1rem",margin:"2rem","space-sm":"0.5rem"},fontFamily:{"body-sm":["Inter"],display:["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"headline-lg-mobile":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"headline-sm":["Inter"]},fontSize:{"body-sm":["13px",{lineHeight:"18px",fontWeight:"400"}],display:["36px",{lineHeight:"44px",fontWeight:"700"}],"headline-lg":["30px",{lineHeight:"38px",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",fontWeight:"500"}],"headline-lg-mobile":["24px",{lineHeight:"32px",fontWeight:"600"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.02em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",fontWeight:"500"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}]}}}};</script></head><body class="bg-app-bg text-on-surface font-body-md text-body-md min-h-screen antialiased"><aside class="fixed left-0 top-0 h-full w-[248px] bg-surface border-r border-border z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-[72px] px-space-lg flex items-center border-b border-border"><img alt="Reservio official logo horizontal lockup with blue doorway symbol and lowercase text" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCZIvGL6yeBMYx1MV_E6UPjX3k5qnYVUgmsb_856M1pcyW5P69uEaWHFF3ab1cs5Kw42-Egk37emsEZ9Qa6J5liGeRHKfLLC3mkEftjLhcepXnOI58GmQfOlaY67dHtzUO6o4dIcNiGDNw3MIxekipWys0_4Y4vAR6yNYJ05kjBqqOuCs77Cysp7v1hRQB79fAIevr5QpO-4FmZDN0DthmsC6_yMPt_f9yn7__8Ilbo"/><span class="ml-2 font-headline-sm text-headline-sm text-text-primary tracking-tight font-semibold">Reservio</span></div><div class="px-space-md py-space-sm"><div class="px-space-sm pt-space-md pb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Menu Admin</span></div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-label-lg shadow-sm"><a class="flex items-center px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="ringkasan" href="/admin">Ringkasan</a><a class="flex items-center px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="kelola-fasilitas" href="/admin/facilities">Kelola Fasilitas</a><a class="flex items-center px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="reservasi" href="/admin/reservations">Reservasi</a><a class="flex items-center justify-between px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="notifikasi" href="/admin/notifications"><span>Notifikasi</span><span class="px-2 py-0.5 rounded-full bg-status-danger text-on-primary font-label-sm text-label-sm">3</span></a></nav></div></div><div class="p-space-md border-t border-border bg-surface"><div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-surface-container-low"><div class="flex items-center gap-2.5 min-w-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-text-primary truncate font-semibold">Dr. Budi Setiawan</span><div class="flex items-center gap-1.5"><span class="font-label-sm text-label-sm text-text-secondary truncate">Admin Fasilitas</span><span class="px-1.5 py-0.2 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[10px] uppercase font-bold tracking-tight">Administrator</span></div></div></div><a class="text-text-secondary hover:text-status-danger p-1 rounded transition-colors shrink-0" data-path="login" href="#" title="Keluar"><span class="material-symbols-outlined text-[20px]">logout</span></a></div></div></aside><div class="pl-[248px]"><header class="fixed top-0 left-[248px] right-0 h-[72px] bg-surface border-b border-border z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-2 text-text-secondary font-label-lg text-label-lg"><span class="text-text-secondary">Admin</span><span class="material-symbols-outlined text-[16px] text-text-secondary">chevron_right</span><span class="text-text-primary font-semibold">Reservasi</span></div><div class="flex items-center gap-6"><div class="flex items-center gap-2 text-text-secondary font-label-md text-label-md bg-surface-container-low px-3 py-1.5 rounded-lg"><span class="material-symbols-outlined text-[18px]">schedule</span><span>Asia/Jakarta (WIB)</span></div><a class="relative p-2 text-text-secondary hover:text-text-primary rounded-lg transition-colors" data-path="notifikasi" href="/admin/notifications"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-status-danger ring-2 ring-surface"></span></a><div class="h-6 w-[1px] bg-border"></div><div class="flex items-center gap-3"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-text-primary font-medium">Dr. Budi Setiawan</span><span class="font-label-sm text-label-sm text-text-secondary">Administrator</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-[72px] bg-app-bg min-h-screen"><div class="flex flex-col w-full">
+<!-- Content Container with strict desktop spacing -->
+<div class="px-space-xl py-space-lg flex flex-col gap-6 max-w-[1440px] mx-auto w-full">
+<!-- Header & Overline -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm tracking-wider uppercase font-semibold">
+          PANEL KELOLA SISTEM • MANAJEMEN RESERVASI
+        </span>
+</div>
+<div class="flex items-baseline justify-between">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-text-primary font-semibold tracking-tight">Reservasi</h1>
+<p class="font-body-md text-body-md text-text-secondary mt-0.5">Tinjau dan kelola permintaan pemesanan ruangan civitas kampus.</p>
+</div>
+<div class="flex items-center gap-3">
+<button class="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface text-text-secondary hover:text-text-primary shadow-sm hover:shadow transition-all font-label-lg text-label-lg" id="refreshBtn" title="Perbarui Data">
+<span class="material-symbols-outlined text-[18px]">refresh</span>
+<span>Segarkan</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Metrics Strip -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+<!-- Total Permintaan -->
+<div class="bg-surface rounded-xl p-5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-text-secondary font-medium">Total Permintaan</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+</div>
+</div>
+<div class="mt-4 flex items-baseline justify-between">
+<span class="font-display text-display text-text-primary font-bold tracking-tight">28</span>
+<span class="font-label-sm text-label-sm text-text-secondary">Semua Pengajuan</span>
+</div>
+</div>
+<!-- Menunggu Persetujuan -->
+<div class="bg-surface rounded-xl p-5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-text-secondary font-medium">Menunggu Persetujuan</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-status-warning">
+<span class="material-symbols-outlined text-[18px]">pending_actions</span>
+</div>
+</div>
+<div class="mt-4 flex items-baseline justify-between">
+<span class="font-display text-display text-text-primary font-bold tracking-tight">5</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-status-warning font-label-sm text-label-sm font-semibold">
+            Perlu Ditinjau Segera
+          </span>
+</div>
+</div>
+<!-- Disetujui -->
+<div class="bg-surface rounded-xl p-5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-text-secondary font-medium">Disetujui</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-status-success">
+<span class="material-symbols-outlined text-[18px]">task_alt</span>
+</div>
+</div>
+<div class="mt-4 flex items-baseline justify-between">
+<span class="font-display text-display text-text-primary font-bold tracking-tight">19</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-low text-status-success font-label-sm text-label-sm font-semibold">
+            Jadwal Terkonfirmasi
+          </span>
+</div>
+</div>
+<!-- Ditolak / Dibatalkan -->
+<div class="bg-surface rounded-xl p-5 shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-text-secondary font-medium">Ditolak / Dibatalkan</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-low flex items-center justify-center text-status-neutral">
+<span class="material-symbols-outlined text-[18px]">archive</span>
+</div>
+</div>
+<div class="mt-4 flex items-baseline justify-between">
+<span class="font-display text-display text-text-primary font-bold tracking-tight">4</span>
+<span class="font-label-sm text-label-sm text-text-secondary">Arsip Riwayat</span>
+</div>
+</div>
+</div>
+<!-- Filter & Search Toolbar Container -->
+<div class="bg-surface rounded-xl shadow-sm p-4 flex flex-col gap-4">
+<div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+<!-- Search Input -->
+<div class="relative w-full lg:w-96">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-secondary text-[20px]">search</span>
+<input class="w-full h-[42px] pl-10 pr-4 bg-surface-container-low text-text-primary font-body-md text-body-md rounded-xl outline-none focus:bg-surface focus:shadow-md transition-all placeholder:text-text-secondary" id="searchInput" placeholder="Cari nama pemohon atau ruangan..." type="text"/>
+</div>
+<!-- Right Filters: Date & Reset -->
+<div class="flex items-center gap-3 w-full lg:w-auto justify-end">
+<!-- Date Filter Selector -->
+<div class="flex items-center gap-2 px-3.5 h-[42px] bg-surface-container-low rounded-xl text-text-primary font-body-md text-body-md cursor-pointer hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-text-secondary text-[18px]">calendar_today</span>
+<span class="font-label-md text-label-md font-medium">Bulan Ini - Okt 2024</span>
+<span class="material-symbols-outlined text-text-secondary text-[16px]">arrow_drop_down</span>
+</div>
+<!-- Reset Filter Button -->
+<button class="flex items-center gap-1.5 h-[42px] px-3.5 rounded-xl bg-surface-container-low text-text-secondary hover:text-text-primary hover:bg-surface-container transition-colors font-label-md text-label-md" id="resetFilterBtn">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset</span>
+</button>
+</div>
+</div>
+<!-- Segmented Status Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 border-t-0 pt-1">
+<button class="status-tab active px-4 py-1.5 rounded-full font-label-md text-label-md font-medium transition-all bg-primary-container text-on-primary shadow-sm" data-filter="all">
+          Semua <span class="ml-1 opacity-80">(28)</span>
+</button>
+<button class="status-tab px-4 py-1.5 rounded-full font-label-md text-label-md font-medium transition-all text-text-secondary bg-surface-container-low hover:bg-surface-container hover:text-text-primary" data-filter="pending">
+          Menunggu Persetujuan <span class="ml-1 opacity-80">(5)</span>
+</button>
+<button class="status-tab px-4 py-1.5 rounded-full font-label-md text-label-md font-medium transition-all text-text-secondary bg-surface-container-low hover:bg-surface-container hover:text-text-primary" data-filter="approved">
+          Disetujui <span class="ml-1 opacity-80">(19)</span>
+</button>
+<button class="status-tab px-4 py-1.5 rounded-full font-label-md text-label-md font-medium transition-all text-text-secondary bg-surface-container-low hover:bg-surface-container hover:text-text-primary" data-filter="rejected">
+          Ditolak <span class="ml-1 opacity-80">(2)</span>
+</button>
+<button class="status-tab px-4 py-1.5 rounded-full font-label-md text-label-md font-medium transition-all text-text-secondary bg-surface-container-low hover:bg-surface-container hover:text-text-primary" data-filter="cancelled">
+          Dibatalkan <span class="ml-1 opacity-80">(2)</span>
+</button>
+</div>
+</div>
+<!-- Reservations Data Table -->
+<div class="bg-surface rounded-xl shadow-sm overflow-hidden flex flex-col">
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-text-secondary font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-3 px-5 font-semibold">Pemohon</th>
+<th class="py-3 px-5 font-semibold">Fasilitas</th>
+<th class="py-3 px-5 font-semibold">Tanggal</th>
+<th class="py-3 px-5 font-semibold">Waktu (WIB)</th>
+<th class="py-3 px-5 font-semibold">Peserta</th>
+<th class="py-3 px-5 font-semibold">Status</th>
+<th class="py-3 px-5 font-semibold text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-text-primary font-body-md text-body-md" id="tableBody">
+<!-- Row 1: Menunggu Persetujuan -->
+<tr class="reservation-row hover:bg-surface-container-low transition-colors" data-status="pending">
+<td class="py-4 px-5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-semibold font-label-md text-label-md">
+                    RP
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-text-primary font-semibold truncate leading-tight">Ridho Pratama</span>
+<span class="mt-0.5 px-2 py-0.5 w-max rounded bg-surface-container text-text-secondary font-label-sm text-label-sm font-medium">Informatika</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">meeting_room</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-medium truncate">Ruang Rapat 01</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Gedung A, Lt. 2</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">calendar_month</span>
+<span>24 Okt 2024</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">schedule</span>
+<span>09:00 - 11:30</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-secondary font-body-md">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span>10 Orang</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-warning"></span>
+                  Menunggu Persetujuan
+                </span>
+</td>
+<td class="py-4 px-5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low text-status-success hover:bg-surface-container-high transition-colors font-label-sm text-label-sm font-semibold flex items-center gap-1" title="Setujui Pengajuan">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Setujui</span>
+</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low text-status-danger hover:bg-surface-container-high transition-colors font-label-sm text-label-sm font-semibold flex items-center gap-1" title="Tolak Pengajuan">
+<span class="material-symbols-outlined text-[16px]">close</span>
+<span>Tolak</span>
+</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface text-text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm font-medium">
+                    Lihat Detail
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Disetujui -->
+<tr class="reservation-row hover:bg-surface-container-low transition-colors" data-status="approved">
+<td class="py-4 px-5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-semibold font-label-md text-label-md">
+                    SA
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-text-primary font-semibold truncate leading-tight">Prof. Dr. Ir. Siti Aminah</span>
+<span class="mt-0.5 px-2 py-0.5 w-max rounded bg-surface-container text-text-secondary font-label-sm text-label-sm font-medium">Teknik Elektro</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">theaters</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-medium truncate">Auditorium &amp; Teater Mini 01</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Gedung Utama, Lt. 3</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">calendar_month</span>
+<span>24 Okt 2024</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">schedule</span>
+<span>13:00 - 16:00</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-secondary font-body-md">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span>85 Orang</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low text-status-success font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+                  Disetujui
+                </span>
+</td>
+<td class="py-4 px-5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm font-medium">
+                    Lihat Detail
+                  </button>
+<button class="p-1.5 rounded-lg text-text-secondary hover:text-text-primary hover:bg-surface-container-low transition-colors" title="Menu Opsi">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Menunggu Persetujuan -->
+<tr class="reservation-row hover:bg-surface-container-low transition-colors" data-status="pending">
+<td class="py-4 px-5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-semibold font-label-md text-label-md">
+                    AF
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-text-primary font-semibold truncate leading-tight">Ahmad Fauzi, S.Kom.</span>
+<span class="mt-0.5 px-2 py-0.5 w-max rounded bg-surface-container text-text-secondary font-label-sm text-label-sm font-medium">Sistem Informasi</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-medium truncate">Laboratorium Komputer Terpadu</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Gedung Sains, Lt. 2</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">calendar_month</span>
+<span>25 Okt 2024</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">schedule</span>
+<span>10:00 - 12:00</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-secondary font-body-md">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span>30 Orang</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-status-warning font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-warning"></span>
+                  Menunggu Persetujuan
+                </span>
+</td>
+<td class="py-4 px-5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low text-status-success hover:bg-surface-container-high transition-colors font-label-sm text-label-sm font-semibold flex items-center gap-1" title="Setujui Pengajuan">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Setujui</span>
+</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface-container-low text-status-danger hover:bg-surface-container-high transition-colors font-label-sm text-label-sm font-semibold flex items-center gap-1" title="Tolak Pengajuan">
+<span class="material-symbols-outlined text-[16px]">close</span>
+<span>Tolak</span>
+</button>
+<button class="px-2.5 py-1.5 rounded-lg bg-surface text-text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm font-medium">
+                    Lihat Detail
+                  </button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Ditolak -->
+<tr class="reservation-row hover:bg-surface-container-low transition-colors" data-status="rejected">
+<td class="py-4 px-5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-semibold font-label-md text-label-md">
+                    DA
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-text-primary font-semibold truncate leading-tight">Dian Anggraini</span>
+<span class="mt-0.5 px-2 py-0.5 w-max rounded bg-surface-container text-text-secondary font-label-sm text-label-sm font-medium">Manajemen Bisnis</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">co_present</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-medium truncate">Ruang Rapat Eksekutif A</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Gedung Rektorat, Lt. 1</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">calendar_month</span>
+<span>25 Okt 2024</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">schedule</span>
+<span>14:00 - 15:30</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-secondary font-body-md">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span>6 Orang</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low text-status-danger font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-danger"></span>
+                  Ditolak
+                </span>
+</td>
+<td class="py-4 px-5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm font-medium">
+                    Lihat Detail
+                  </button>
+<button class="p-1.5 rounded-lg text-text-secondary hover:text-text-primary hover:bg-surface-container-low transition-colors" title="Menu Opsi">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Dibatalkan -->
+<tr class="reservation-row hover:bg-surface-container-low transition-colors" data-status="cancelled">
+<td class="py-4 px-5">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-surface-container-high flex items-center justify-center text-primary font-semibold font-label-md text-label-md">
+                    BT
+                  </div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-headline-sm text-text-primary font-semibold truncate leading-tight">BEM Fakultas Teknik</span>
+<span class="mt-0.5 px-2 py-0.5 w-max rounded bg-surface-container text-text-secondary font-label-sm text-label-sm font-medium">Organisasi Mahasiswa</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-medium truncate">Ruang Diskusi Kolaboratif 03</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Gedung Perpustakaan, Lt. 2</span>
+</div>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">calendar_month</span>
+<span>26 Okt 2024</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-primary font-body-md">
+<span class="material-symbols-outlined text-text-secondary text-[16px]">schedule</span>
+<span>16:00 - 18:00</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<div class="flex items-center gap-1.5 text-text-secondary font-body-md">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span>22 Orang</span>
+</div>
+</td>
+<td class="py-4 px-5">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low text-status-neutral font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-neutral"></span>
+                  Dibatalkan
+                </span>
+</td>
+<td class="py-4 px-5 text-right">
+<div class="flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low text-text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm font-medium">
+                    Lihat Detail
+                  </button>
+<button class="p-1.5 rounded-lg text-text-secondary hover:text-text-primary hover:bg-surface-container-low transition-colors" title="Menu Opsi">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Strip -->
+<div class="py-3.5 px-5 bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-3 text-text-secondary">
+<span class="font-body-sm text-body-sm">
+          Menampilkan <span class="font-semibold text-text-primary">5</span> dari <span class="font-semibold text-text-primary">28</span> permohonan reservasi
+        </span>
+<div class="flex items-center gap-1.5">
+<button class="px-3 py-1 rounded-lg bg-surface text-text-secondary hover:text-text-primary font-label-sm text-label-sm shadow-sm transition-all flex items-center gap-1 disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+<span>Sebelumnya</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold shadow-sm flex items-center justify-center">
+            1
+          </button>
+<button class="w-8 h-8 rounded-lg bg-surface text-text-secondary hover:text-text-primary font-label-sm text-label-sm font-medium shadow-sm hover:shadow transition-all flex items-center justify-center">
+            2
+          </button>
+<button class="w-8 h-8 rounded-lg bg-surface text-text-secondary hover:text-text-primary font-label-sm text-label-sm font-medium shadow-sm hover:shadow transition-all flex items-center justify-center">
+            3
+          </button>
+<button class="px-3 py-1 rounded-lg bg-surface text-text-secondary hover:text-text-primary font-label-sm text-label-sm shadow-sm transition-all flex items-center gap-1">
+<span>Berikutnya</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Clean Empty State Preview Panel (Hidden by default, can be toggled via filter/search) -->
+<div class="hidden bg-surface rounded-xl shadow-sm p-10 flex-col items-center justify-center text-center" id="emptyState">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-low text-text-secondary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[32px]">manage_search</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-semibold">Pratinjau: Tidak Ada Permintaan Ditemukan</h3>
+<p class="font-body-md text-body-md text-text-secondary mt-1.5 max-w-md">
+        Sesuaikan kata kunci pencarian atau reset filter untuk menampilkan kembali seluruh reservasi ruangan yang aktif.
+      </p>
+<button class="mt-5 px-4 py-2 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-sm hover:shadow transition-all" id="emptyResetBtn">
+        Reset Filter
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Simple client-side micro-interactions for tabs and search filtering
+  const tabs = document.querySelectorAll('.status-tab');
+  const rows = document.querySelectorAll('.reservation-row');
+  const searchInput = document.getElementById('searchInput');
+  const resetBtn = document.getElementById('resetFilterBtn');
+  const emptyResetBtn = document.getElementById('emptyResetBtn');
+  const emptyState = document.getElementById('emptyState');
+  const tableBody = document.getElementById('tableBody');
+
+  let currentStatus = 'all';
+
+  function applyFilters() {
+    const term = searchInput.value.toLowerCase().trim();
+    let visibleCount = 0;
+
+    rows.forEach(row => {
+      const rowStatus = row.getAttribute('data-status');
+      const textContent = row.textContent.toLowerCase();
+
+      const matchesStatus = (currentStatus === 'all') || (rowStatus === currentStatus);
+      const matchesSearch = textContent.includes(term);
+
+      if (matchesStatus && matchesSearch) {
+        row.style.display = '';
+        visibleCount++;
+      } else {
+        row.style.display = 'none';
+      }
+    });
+
+    if (visibleCount === 0) {
+      emptyState.classList.remove('hidden');
+      emptyState.classList.add('flex');
+    } else {
+      emptyState.classList.add('hidden');
+      emptyState.classList.remove('flex');
+    }
+  }
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => {
+        t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        t.classList.add('text-text-secondary', 'bg-surface-container-low');
+      });
+
+      tab.classList.remove('text-text-secondary', 'bg-surface-container-low');
+      tab.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+
+      currentStatus = tab.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+
+  function resetAll() {
+    searchInput.value = '';
+    currentStatus = 'all';
+    tabs.forEach((t, i) => {
+      if (i === 0) {
+        t.classList.remove('text-text-secondary', 'bg-surface-container-low');
+        t.classList.add('bg-primary-container', 'text-on-primary', 'shadow-sm');
+      } else {
+        t.classList.remove('bg-primary-container', 'text-on-primary', 'shadow-sm');
+        t.classList.add('text-text-secondary', 'bg-surface-container-low');
+      }
+    });
+    applyFilters();
+  }
+
+  resetBtn.addEventListener('click', resetAll);
+  emptyResetBtn.addEventListener('click', resetAll);
+  document.getElementById('refreshBtn').addEventListener('click', () => {
+    resetAll();
+  });
+</script></main></div></body></html>

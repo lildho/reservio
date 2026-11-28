@@ -1,0 +1,381 @@
+<!DOCTYPE html><html class="h-full" lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_blank" name="shell-type"><title>Reservio - Autentikasi</title><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-error":"#ffffff","surface-container-high":"#e1e8fd","on-primary":"#ffffff","on-error-container":"#93000a","on-secondary":"#ffffff","text-secondary":"#64748B","background":"#f9f9ff","surface-variant":"#dce2f7","tertiary-fixed":"#ffdbcd","surface-tint":"#0053db","inverse-surface":"#293040","surface-dim":"#d3daef","on-background":"#141b2b","inverse-on-surface":"#edf0ff","on-tertiary":"#ffffff","tertiary":"#943700","surface-container-lowest":"#ffffff","surface-container-low":"#f1f3ff","border":"#E5E7EB","on-primary-container":"#eeefff","status-danger":"#DC2626","outline":"#737686","on-surface":"#141b2b","secondary-fixed":"#d3e4fe","status-warning":"#D97706","primary-fixed":"#dbe1ff","on-tertiary-container":"#ffede6","text-primary":"#111827","surface-container-highest":"#dce2f7","tertiary-container":"#bc4800","status-neutral":"#64748B","error":"#ba1a1a","app-bg":"#F8FAFC","on-primary-fixed-variant":"#003ea8","on-secondary-fixed-variant":"#38485d","tertiary-fixed-dim":"#ffb596","on-secondary-container":"#54647a","outline-variant":"#c3c6d7","on-secondary-fixed":"#0b1c30","on-surface-variant":"#434655","on-tertiary-fixed-variant":"#7d2d00","inverse-primary":"#b4c5ff","secondary-fixed-dim":"#b7c8e1","status-success":"#16A34A","primary-container":"#2563eb","surface":"#FFFFFF","primary-fixed-dim":"#b4c5ff","secondary-container":"#d0e1fb","error-container":"#ffdad6","on-primary-fixed":"#00174b","primary":"#004ac6","surface-bright":"#f9f9ff","on-tertiary-fixed":"#360f00","secondary":"#505f76","surface-container":"#e9edff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-xl":"2rem","space-sm":"0.5rem","space-lg":"1.5rem","space-xs":"0.25rem","gutter-mobile":"1rem",gutter:"1.5rem","margin-mobile":"1rem",margin:"2rem","space-md":"1rem"},fontFamily:{"body-md":["Inter"],"headline-lg-mobile":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-sm":["Inter"],"label-sm":["Inter"],"headline-lg":["Inter"],display:["Inter"],"label-lg":["Inter"],"headline-md":["Inter"],"body-sm":["Inter"]},fontSize:{"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"headline-lg-mobile":["24px",{lineHeight:"32px",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",fontWeight:"500"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.02em",fontWeight:"600"}],"headline-lg":["30px",{lineHeight:"38px",fontWeight:"600"}],display:["36px",{lineHeight:"44px",fontWeight:"700"}],"label-lg":["14px",{lineHeight:"20px",fontWeight:"500"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"600"}],"body-sm":["13px",{lineHeight:"18px",fontWeight:"400"}]}}}}</script></head><body class="min-h-full bg-app-bg font-body-md text-body-md text-on-surface flex flex-col"><header class="w-full bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] sticky top-0 z-50"><div class="h-16 max-w-7xl mx-auto px-gutter flex items-center justify-between"><div class="flex items-center gap-3"><img alt="Reservio official logo horizontal lockup with blue doorway symbol and lowercase text" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCZIvGL6yeBMYx1MV_E6UPjX3k5qnYVUgmsb_856M1pcyW5P69uEaWHFF3ab1cs5Kw42-Egk37emsEZ9Qa6J5liGeRHKfLLC3mkEftjLhcepXnOI58GmQfOlaY67dHtzUO6o4dIcNiGDNw3MIxekipWys0_4Y4vAR6yNYJ05kjBqqOuCs77Cysp7v1hRQB79fAIevr5QpO-4FmZDN0DthmsC6_yMPt_f9yn7__8Ilbo"><span class="font-headline-sm text-headline-sm text-text-primary tracking-tight">Reservio</span></div><a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-text-secondary hover:text-text-primary hover:bg-surface-container-low px-3 py-1.5 rounded-lg transition-colors" data-path="home" href="#"><span class="material-symbols-outlined text-[18px]">arrow_back</span><span>Kembali ke beranda</span></a></div></header><main class="flex-1 flex flex-col justify-center items-center py-space-xl px-gutter-mobile md:px-gutter"><div class="flex flex-col w-full max-w-[1240px] mx-auto py-2 md:py-6">
+<!-- Card Container: 2-Column Balanced Architecture -->
+<div class="w-full bg-surface rounded-2xl shadow-[0_4px_25px_rgba(0,0,0,0.06)] overflow-hidden grid grid-cols-1 lg:grid-cols-12 min-h-[740px]">
+<!-- LEFT COLUMN: Photographic Room Visual with Dark Scrim & Corporate Badges -->
+<div class="lg:col-span-6 relative p-8 md:p-12 flex flex-col justify-between overflow-hidden min-h-[460px] lg:min-h-full">
+<!-- Background Visual -->
+<img alt="Modern minimalist campus study and collaborative meeting room with warm natural daylight" class="absolute inset-0 w-full h-full object-cover object-center scale-105 transition-transform duration-1000 ease-out" data-alt="Modern high-ceiling corporate boardroom with floor-to-ceiling panoramic glass windows looking out to lush green trees and courtyard architecture, warm blonde wood conference table with ergonomic swivel chairs, minimal recessed ceiling lighting and wall-mounted screen in warm natural daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4KUFoJtrxkMqqiIaG-vavNCk_v3xO1b0GlmGA_WV1Ut2ZoYWc_aStcyI1zj-jEPqk_vl85RngmcRRfoiRFOWu1-q5t3wnb-iWck-Cramj6GDWVSyV9VokDMv25IZw4YKm11j7TtRwRC6-Mg0AZKIawPjQnQlOaPYFzrBPyzUJjzORUqfzZHDO0xBCJbSllDnW-M9jfqYNu3JyLXlUEdC7pZ62_6tF4PQSdf53sR4">
+<!-- Subtle Dark Cinematic Gradient Scrim for crisp text contrast -->
+<div class="absolute inset-0 bg-gradient-to-t from-[#0b1329]/95 via-[#111c38]/60 to-[#0b1329]/40 backdrop-blur-[0.5px]"></div>
+<!-- Top Badges / Identity Markers -->
+<div class="relative z-10 flex items-center justify-between gap-3">
+<div class="inline-flex items-center gap-2 bg-surface/15 backdrop-blur-md px-3.5 py-1.5 rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-surface">SISTEM RUANG TERPADU</span>
+</div>
+<span class="font-label-sm text-label-sm text-surface/80 bg-inverse-surface/40 backdrop-blur-sm px-2.5 py-1 rounded-md">v2.4.0</span>
+</div>
+<!-- Center Subtle Focal Tagline -->
+<div class="relative z-10 my-auto py-12">
+<div class="w-12 h-1 bg-primary-container rounded-full mb-6"></div>
+<h2 class="font-display text-display text-white max-w-md tracking-tight leading-tight">
+          Kolaborasi tanpa batas di ruang yang tepat.
+        </h2>
+<p class="font-body-md text-body-md text-surface/80 mt-3 max-w-sm">
+          Platform manajemen terpusat untuk pemesanan auditorium, ruang seminar, studio kreatif, dan lab komputer instansi.
+        </p>
+</div>
+<!-- Bottom Meta & Security Trust Badge -->
+<div class="relative z-10 space-y-4 pt-6">
+<div class="flex items-center gap-3 bg-surface/10 backdrop-blur-md p-3.5 rounded-xl">
+<div class="w-9 h-9 rounded-lg bg-surface/20 flex items-center justify-center text-surface shrink-0">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-md text-label-md text-white font-semibold">Otentikasi Aman Lembaga Terdaftar</p>
+<p class="font-label-sm text-label-sm text-surface/75 truncate">Enkripsi standar institusi untuk reservasi resmi</p>
+</div>
+</div>
+<div class="flex items-center justify-between text-surface/60 font-label-sm text-label-sm px-1">
+<span>Kapasitas 12-250 Kursi</span>
+<span>•</span>
+<span>Akses Terjadwal Realtime</span>
+<span>•</span>
+<span>WIB (UTC+7)</span>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Registration Form -->
+<div class="lg:col-span-6 p-8 md:p-12 lg:p-14 flex flex-col justify-between bg-surface">
+<div>
+<!-- Brand & Interactive State Control Header -->
+<div class="flex items-center justify-between mb-8">
+<div class="flex items-center gap-2.5">
+<img alt="Reservio Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCZIvGL6yeBMYx1MV_E6UPjX3k5qnYVUgmsb_856M1pcyW5P69uEaWHFF3ab1cs5Kw42-Egk37emsEZ9Qa6J5liGeRHKfLLC3mkEftjLhcepXnOI58GmQfOlaY67dHtzUO6o4dIcNiGDNw3MIxekipWys0_4Y4vAR6yNYJ05kjBqqOuCs77Cysp7v1hRQB79fAIevr5QpO-4FmZDN0DthmsC6_yMPt_f9yn7__8Ilbo">
+</div>
+<!-- Dev / Simulation Toggle for Testing Form Errors cleanly -->
+<button class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-surface-container-low text-text-secondary hover:text-text-primary hover:bg-surface-container transition-colors font-label-sm text-label-sm" id="toggleValidationBtn" title="Klik untuk melihat preview feedback validasi form" type="button">
+<span class="material-symbols-outlined text-[15px]">tune</span>
+<span id="simulasiLabel">Simulasi Validasi</span>
+</button>
+</div>
+<!-- Section Title & Subheading -->
+<div class="mb-6">
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight font-semibold">
+            Buat akun Reservio
+          </h1>
+<p class="font-body-md text-body-md text-text-secondary mt-1">
+            Daftar untuk mulai memesan fasilitas kampus dan kantor terpadu.
+          </p>
+</div>
+<!-- Global Validation Callout Alert (Hidden by default, triggered on demo toggle or invalid submit) -->
+<div class="hidden mb-6 p-3.5 bg-error-container/40 rounded-xl flex items-start gap-3 transition-all duration-200" id="globalErrorAlert">
+<span class="material-symbols-outlined text-error text-[20px] shrink-0 mt-0.5">error</span>
+<div class="space-y-0.5">
+<p class="font-label-md text-label-md text-on-surface font-semibold">Terdapat data yang belum sesuai</p>
+<p class="font-label-sm text-label-sm text-text-secondary" id="globalErrorMsg">Semua bidang bertanda wajib harus dilengkapi dengan benar.</p>
+</div>
+</div>
+<!-- Registration Form -->
+<form class="space-y-4" id="registerForm" onsubmit="event.preventDefault(); handleSubmit();">
+<!-- Field 1: Nama Lengkap -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-text-primary" for="fullName">
+              Nama lengkap <span class="text-error">*</span>
+</label>
+<div class="relative">
+<input class="w-full h-11 px-3.5 bg-surface-container-lowest text-text-primary placeholder:text-status-neutral/60 font-body-md text-body-md rounded-xl shadow-sm outline-none transition-all duration-150 focus:bg-surface focus:shadow-[0_0_0_3px_rgba(37,99,235,0.18)]" id="fullName" name="fullName" placeholder="cth. Ridho Pratama" type="text">
+</div>
+<p class="hidden font-label-sm text-label-sm text-error flex items-center gap-1 mt-1" id="nameError">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span>Nama lengkap wajib diisi minimal 3 karakter.</span>
+</p>
+</div>
+<!-- Field 2: Email Institusi -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="block font-label-md text-label-md text-text-primary" for="email">
+                Email <span class="text-error">*</span>
+</label>
+<span class="font-label-sm text-label-sm text-text-secondary">Domain institusi</span>
+</div>
+<div class="relative">
+<input class="w-full h-11 px-3.5 bg-surface-container-lowest text-text-primary placeholder:text-status-neutral/60 font-body-md text-body-md rounded-xl shadow-sm outline-none transition-all duration-150 focus:bg-surface focus:shadow-[0_0_0_3px_rgba(37,99,235,0.18)]" id="email" name="email" placeholder="nama@instansi.ac.id" type="email">
+</div>
+<p class="hidden font-label-sm text-label-sm text-error flex items-center gap-1 mt-1" id="emailError">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span>Format email harus menggunakan domain institusi resmi (@instansi.ac.id).</span>
+</p>
+</div>
+<!-- Field 3 & 4: Password & Confirm Password in 2-Column Desktop Flow -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+<!-- Field 3: Kata Sandi -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-text-primary" for="password">
+                Kata sandi <span class="text-error">*</span>
+</label>
+<div class="relative flex items-center">
+<input class="w-full h-11 pl-3.5 pr-10 bg-surface-container-lowest text-text-primary placeholder:text-status-neutral/60 font-body-md text-body-md rounded-xl shadow-sm outline-none transition-all duration-150 focus:bg-surface focus:shadow-[0_0_0_3px_rgba(37,99,235,0.18)]" id="password" name="password" placeholder="Minimal 8 karakter" type="password">
+<button aria-label="Tampilkan atau sembunyikan kata sandi" class="absolute right-2.5 text-text-secondary hover:text-text-primary p-1 rounded transition-colors" id="togglePasswordBtn" type="button">
+<span class="material-symbols-outlined text-[19px]" id="passwordIcon">visibility</span>
+</button>
+</div>
+<p class="hidden font-label-sm text-label-sm text-error flex items-center gap-1 mt-1" id="passwordError">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span>Minimal 8 karakter.</span>
+</p>
+</div>
+<!-- Field 4: Konfirmasi Kata Sandi -->
+<div class="space-y-1.5">
+<label class="block font-label-md text-label-md text-text-primary" for="confirmPassword">
+                Konfirmasi kata sandi <span class="text-error">*</span>
+</label>
+<div class="relative flex items-center">
+<input class="w-full h-11 pl-3.5 pr-10 bg-surface-container-lowest text-text-primary placeholder:text-status-neutral/60 font-body-md text-body-md rounded-xl shadow-sm outline-none transition-all duration-150 focus:bg-surface focus:shadow-[0_0_0_3px_rgba(37,99,235,0.18)]" id="confirmPassword" name="confirmPassword" placeholder="Ulangi kata sandi Anda" type="password">
+<button aria-label="Tampilkan atau sembunyikan konfirmasi kata sandi" class="absolute right-2.5 text-text-secondary hover:text-text-primary p-1 rounded transition-colors" id="toggleConfirmPasswordBtn" type="button">
+<span class="material-symbols-outlined text-[19px]" id="confirmPasswordIcon">visibility</span>
+</button>
+</div>
+<p class="hidden font-label-sm text-label-sm text-error flex items-center gap-1 mt-1" id="confirmError">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span>Konfirmasi kata sandi harus sama persis dengan kata sandi.</span>
+</p>
+</div>
+</div>
+<!-- Terms / Ketentuan Penggunaan Checkbox -->
+<div class="pt-1.5 pb-2">
+<label class="flex items-start gap-2.5 cursor-pointer group">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary-container bg-surface-container-low focus:ring-0 focus:ring-offset-0 cursor-pointer" id="termsCheckbox" name="terms" type="checkbox">
+<span class="font-body-sm text-body-sm text-text-secondary group-hover:text-text-primary transition-colors leading-relaxed">
+                Saya menyetujui ketentuan penggunaan fasilitas kampus terpadu dan tata tertib pemanfaatan ruang publik.
+              </span>
+</label>
+<p class="hidden font-label-sm text-label-sm text-error flex items-center gap-1 mt-1 pl-6" id="termsError">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span>Anda harus menyetujui ketentuan penggunaan.</span>
+</p>
+</div>
+<!-- Submit Action Button -->
+<div class="pt-2">
+<button class="w-full h-11 bg-primary-container hover:bg-primary text-white font-label-lg text-label-lg font-semibold rounded-xl shadow-sm hover:shadow-md transition-all duration-150 flex items-center justify-center gap-2 group active:scale-[0.99]" id="submitBtn" type="submit">
+<span id="submitText">Buat Akun</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform" id="submitIcon">arrow_forward</span>
+<!-- Subtle Loader Icon (hidden default) -->
+<svg class="hidden animate-spin h-5 w-5 text-white" fill="none" id="submitSpinner" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+<path class="opacity-75" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" fill="currentColor"></path>
+</svg>
+</button>
+</div>
+</form>
+</div>
+<!-- Footer Navigation & Links -->
+<div class="mt-8 pt-6 border-t-0 space-y-3">
+<div class="text-center font-body-md text-body-md text-text-secondary">
+<span>Sudah punya akun?</span>
+<a class="font-semibold text-primary-container hover:text-primary hover:underline ml-1" data-path="login" href="#">
+            Masuk
+          </a>
+</div>
+<div class="text-center">
+<a class="inline-flex items-center gap-1 font-label-sm text-label-sm text-text-secondary hover:text-text-primary py-1 px-2 rounded-lg transition-colors" data-path="home" href="#">
+<span class="material-symbols-outlined text-[16px]">west</span>
+<span>Kembali ke beranda</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // DOM Elements
+  const togglePassBtn = document.getElementById('togglePasswordBtn');
+  const passInput = document.getElementById('password');
+  const passIcon = document.getElementById('passwordIcon');
+
+  const toggleConfirmBtn = document.getElementById('toggleConfirmPasswordBtn');
+  const confirmInput = document.getElementById('confirmPassword');
+  const confirmIcon = document.getElementById('confirmPasswordIcon');
+
+  const toggleValidationBtn = document.getElementById('toggleValidationBtn');
+  const simulasiLabel = document.getElementById('simulasiLabel');
+
+  const nameInput = document.getElementById('fullName');
+  const emailInput = document.getElementById('email');
+  const termsCheckbox = document.getElementById('termsCheckbox');
+
+  const nameError = document.getElementById('nameError');
+  const emailError = document.getElementById('emailError');
+  const passError = document.getElementById('passwordError');
+  const confirmError = document.getElementById('confirmError');
+  const termsError = document.getElementById('termsError');
+  const globalAlert = document.getElementById('globalErrorAlert');
+  const globalErrorMsg = document.getElementById('globalErrorMsg');
+
+  const submitBtn = document.getElementById('submitBtn');
+  const submitText = document.getElementById('submitText');
+  const submitIcon = document.getElementById('submitIcon');
+  const submitSpinner = document.getElementById('submitSpinner');
+
+  let isSimulationActive = false;
+
+  // Toggle Password Visibility
+  if (togglePassBtn && passInput && passIcon) {
+    togglePassBtn.addEventListener('click', () => {
+      const isPass = passInput.type === 'password';
+      passInput.type = isPass ? 'text' : 'password';
+      passIcon.textContent = isPass ? 'visibility_off' : 'visibility';
+    });
+  }
+
+  // Toggle Confirm Password Visibility
+  if (toggleConfirmBtn && confirmInput && confirmIcon) {
+    toggleConfirmBtn.addEventListener('click', () => {
+      const isPass = confirmInput.type === 'password';
+      confirmInput.type = isPass ? 'text' : 'password';
+      confirmIcon.textContent = isPass ? 'visibility_off' : 'visibility';
+    });
+  }
+
+  // Toggle Validation Demo Simulation
+  if (toggleValidationBtn) {
+    toggleValidationBtn.addEventListener('click', () => {
+      isSimulationActive = !isSimulationActive;
+
+      if (isSimulationActive) {
+        simulasiLabel.textContent = "Reset Simulasi";
+        // Fill sample invalid data for inspection
+        if (!nameInput.value) nameInput.value = "R";
+        if (!emailInput.value) emailInput.value = "ridho@gmail.com";
+        if (!passInput.value) passInput.value = "12345678";
+        if (!confirmInput.value) confirmInput.value = "passwordBeda";
+        termsCheckbox.checked = false;
+
+        showValidationErrors({
+          name: true,
+          email: true,
+          password: false,
+          confirm: true,
+          terms: true,
+          summary: "Format email harus menggunakan domain institusi (@instansi.ac.id) dan konfirmasi sandi harus sesuai."
+        });
+      } else {
+        simulasiLabel.textContent = "Simulasi Validasi";
+        clearValidationErrors();
+      }
+    });
+  }
+
+  function showValidationErrors(errs) {
+    globalAlert.classList.remove('hidden');
+    if (errs.summary) globalErrorMsg.textContent = errs.summary;
+
+    if (errs.name) {
+      nameError.classList.remove('hidden');
+      nameInput.classList.add('bg-error-container/20');
+    } else {
+      nameError.classList.add('hidden');
+      nameInput.classList.remove('bg-error-container/20');
+    }
+
+    if (errs.email) {
+      emailError.classList.remove('hidden');
+      emailInput.classList.add('bg-error-container/20');
+    } else {
+      emailError.classList.add('hidden');
+      emailInput.classList.remove('bg-error-container/20');
+    }
+
+    if (errs.password) {
+      passError.classList.remove('hidden');
+      passInput.classList.add('bg-error-container/20');
+    } else {
+      passError.classList.add('hidden');
+      passInput.classList.remove('bg-error-container/20');
+    }
+
+    if (errs.confirm) {
+      confirmError.classList.remove('hidden');
+      confirmInput.classList.add('bg-error-container/20');
+    } else {
+      confirmError.classList.add('hidden');
+      confirmInput.classList.remove('bg-error-container/20');
+    }
+
+    if (errs.terms) {
+      termsError.classList.remove('hidden');
+    } else {
+      termsError.classList.add('hidden');
+    }
+  }
+
+  function clearValidationErrors() {
+    globalAlert.classList.add('hidden');
+    nameError.classList.add('hidden');
+    emailError.classList.add('hidden');
+    passError.classList.add('hidden');
+    confirmError.classList.add('hidden');
+    termsError.classList.add('hidden');
+
+    nameInput.classList.remove('bg-error-container/20');
+    emailInput.classList.remove('bg-error-container/20');
+    passInput.classList.remove('bg-error-container/20');
+    confirmInput.classList.remove('bg-error-container/20');
+  }
+
+  function handleSubmit() {
+    clearValidationErrors();
+
+    const nameVal = nameInput.value.trim();
+    const emailVal = emailInput.value.trim();
+    const passVal = passInput.value;
+    const confirmVal = confirmInput.value;
+    const termsVal = termsCheckbox.checked;
+
+    const errors = {
+      name: nameVal.length < 3,
+      email: !emailVal.endsWith('.ac.id') && !emailVal.includes('@instansi'),
+      password: passVal.length < 8,
+      confirm: confirmVal !== passVal || confirmVal === '',
+      terms: !termsVal,
+      summary: ''
+    };
+
+    const hasAnyError = errors.name || errors.email || errors.password || errors.confirm || errors.terms;
+
+    if (hasAnyError) {
+      if (!nameVal || !emailVal || !passVal || !confirmVal) {
+        errors.summary = "Semua bidang wajib diisi.";
+      } else if (errors.email) {
+        errors.summary = "Format email harus menggunakan domain institusi (@instansi.ac.id).";
+      } else if (errors.confirm) {
+        errors.summary = "Konfirmasi kata sandi harus sama persis dengan kata sandi.";
+      } else {
+        errors.summary = "Silakan periksa kembali data pendaftaran Anda.";
+      }
+      showValidationErrors(errors);
+      return;
+    }
+
+    // Success Loading Simulation
+    submitBtn.disabled = true;
+    submitText.textContent = "Mendaftarkan Akun...";
+    submitIcon.classList.add('hidden');
+    submitSpinner.classList.remove('hidden');
+
+    setTimeout(() => {
+      submitBtn.classList.remove('bg-primary-container', 'hover:bg-primary');
+      submitBtn.classList.add('bg-status-success');
+      submitText.textContent = "Pendaftaran Berhasil! Mengalihkan...";
+      submitSpinner.classList.add('hidden');
+
+      setTimeout(() => {
+        window.location.hash = "#dashboard";
+      }, 1200);
+    }, 1000);
+  }
+</script></main><footer class="w-full py-6"><div class="max-w-7xl mx-auto px-gutter text-center font-label-sm text-label-sm text-text-secondary">© 2025 Reservio Inc. Hak cipta dilindungi. Sistem Manajemen &amp; Pemesanan Fasilitas Terpadu.</div></footer>
+
+</body></html>

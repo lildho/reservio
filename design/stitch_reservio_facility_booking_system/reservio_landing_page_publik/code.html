@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reservio — Sistem Manajemen &amp; Reservasi Ruangan Kampus</title>
+<!-- Font Inter from Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN v3 with Forms & Container Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#2563EB',
+              hover: '#1D4ED8',
+              subtle: '#EFF6FF',
+            },
+            surface: '#FFFFFF',
+            canvas: '#F8FAFC',
+            charcoal: '#111827',
+            muted: '#64748B',
+            line: '#E5E7EB',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          letterSpacing: {
+            tightest: '-0.02em',
+          },
+          borderRadius: {
+            'card': '16px',
+            'button': '12px',
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Base Layout Styles -->
+<style data-purpose="base-styling">
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #F8FAFC;
+      color: #111827;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+<!-- END: Base Layout Styles -->
+</head>
+<body class="min-h-screen flex flex-col bg-canvas text-charcoal">
+<!-- BEGIN: TopNavigation -->
+<header class="sticky top-0 z-50 h-[72px] bg-white border-b border-line shadow-xs">
+<div class="max-w-6xl mx-auto h-full px-6 flex items-center justify-between">
+<!-- Sisi Kiri: Brand Logo -->
+<div class="flex items-center gap-8">
+<a class="flex items-center focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-lg p-0.5" href="/">
+<img alt="Reservio Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida/ALJJyrBflUB2795Su91fPtRwIkvsq0hELWTLLCi157eRlGRoYOofhJaTxG8E5kMsR_wTcee1sGrinz24JiL-hO-kAFN6LFtIIIHXrp9DJCBUtBElwD8FvZOBAiV0hDTuufBdJ2dGdksG6yT6_OnxpzirR77MBDys81UXE4jjAkEttQZVa773A6NgWPghNV4WoNOyomiU2D7LbKH1O_go9JZZFVd3fpK_BTCnmiw_ncEJ8Z2m"/>
+</a>
+<!-- Navigasi Menu Utama -->
+<nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6">
+<a class="text-sm font-semibold text-brand transition-colors" href="#">Beranda</a>
+<a class="text-sm font-medium text-muted hover:text-charcoal transition-colors" href="#fasilitas">Fasilitas</a>
+<a class="text-sm font-medium text-muted hover:text-charcoal transition-colors" href="#cara-kerja">Cara Kerja</a>
+</nav>
+</div>
+<!-- Sisi Kanan: Autentikasi & Aksi Pengguna -->
+<div class="flex items-center gap-3">
+<a class="text-sm font-medium text-charcoal hover:text-brand px-3 py-2 transition-colors" href="#login">
+          Masuk
+        </a>
+<a class="bg-brand hover:bg-brand-hover text-white text-sm font-medium px-5 py-2.5 rounded-button transition-colors duration-150 inline-flex items-center justify-center" href="#fasilitas">
+          Jelajahi Ruangan
+        </a>
+</div>
+</div>
+</header>
+<!-- END: TopNavigation -->
+<!-- BEGIN: MainContent -->
+<main class="flex-grow">
+<!-- BEGIN: HeroSection -->
+<section aria-label="Sorotan Utama" class="pt-16 pb-20 px-6">
+<div class="max-w-6xl mx-auto text-center">
+<!-- Headline Utama -->
+<h1 class="text-4xl sm:text-5xl lg:text-[52px] font-semibold text-charcoal tracking-tightest leading-[1.15] max-w-4xl mx-auto">
+          Temukan ruang yang tepat. Pesan tanpa bentrok.
+        </h1>
+<!-- Sub-headline Ringkas & Tenang -->
+<p class="mt-4 text-base sm:text-lg text-muted max-w-2xl mx-auto leading-relaxed">
+          Reservio memudahkan pencarian fasilitas kampus dan kantor, pengecekan jadwal ketersediaan, serta pengajuan reservasi ruangan secara terpusat dan transparan.
+        </p>
+<!-- Aksi Call to Action -->
+<div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+<a class="bg-brand hover:bg-brand-hover text-white font-medium px-6 py-3.5 rounded-button shadow-sm transition-colors duration-150 text-base inline-flex items-center justify-center" href="#fasilitas">
+            Jelajahi Fasilitas
+          </a>
+<a class="text-charcoal hover:text-brand font-medium px-5 py-3.5 inline-flex items-center gap-2 text-base transition-colors duration-150 group" href="#cara-kerja">
+<span>Cara Kerja</span>
+<svg class="w-4 h-4 text-muted group-hover:text-brand transition-colors" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</a>
+</div>
+<!-- Wadah Visual Anchor Fotografi Arsitektural -->
+<div class="mt-12 relative rounded-2xl overflow-hidden border border-slate-200/80 shadow-xs bg-slate-100">
+<img alt="Ruang Rapat Utama Reservio" class="w-full h-[320px] sm:h-[400px] md:h-[460px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJIyAeqyN2U56YiefjErA3n_U6sJKfecnXKSnpztd57AlmK0LxMaU-pqSeuorGXvMLOmAnDAFs2uQMwuBRzG9aQCMZryzUGtD-BOVl73tvib7zoVY-omfcyWhX_3yJ6d6nCXaC2hk_KVmzyBND0HIhTK4El4EtE_vnSvau9MBAPMxxo2MYcuphZG42tqcmpwRIa6R5BUS-fWetA4UyHPtdmGp1VIMvVC6UrjQNOus"/>
+<!-- Badge Keterangan Minimalis Sudut Bawah -->
+<div class="absolute bottom-4 left-4 sm:bottom-6 sm:left-6 bg-white/95 backdrop-blur-xs px-4 py-2 rounded-xl text-xs sm:text-sm font-medium text-charcoal shadow-sm border border-slate-100">
+            Ruang Rapat Eksekutif 01 · Gedung Utama Lt. 2
+          </div>
+</div>
+</div>
+</section>
+<!-- END: HeroSection -->
+<!-- BEGIN: ValueSection -->
+<section aria-label="Manfaat Utama Reservio" class="px-6 py-12 bg-white border-y border-line">
+<div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 py-6">
+<!-- Kolom 1: Jadwal Teratur -->
+<div class="flex flex-col items-start" data-purpose="value-card">
+<div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-brand mb-5">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<h2 class="text-lg font-semibold text-charcoal mb-2">Jadwal lebih teratur</h2>
+<p class="text-sm text-muted leading-relaxed">
+            Cegah tumpang tindih pemakaian ruangan dengan visualisasi jadwal ketersediaan yang jelas dan diperbarui.
+          </p>
+</div>
+<!-- Kolom 2: Informasi Terpusat -->
+<div class="flex flex-col items-start" data-purpose="value-card">
+<div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-brand mb-5">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<h2 class="text-lg font-semibold text-charcoal mb-2">Informasi terpusat</h2>
+<p class="text-sm text-muted leading-relaxed">
+            Semua spesifikasi ruangan, kapasitas kursi, dan kelengkapan fasilitas tercantum lengkap dalam satu katalog.
+          </p>
+</div>
+<!-- Kolom 3: Persetujuan Transparan -->
+<div class="flex flex-col items-start" data-purpose="value-card">
+<div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-brand mb-5">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24">
+<path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path>
+</svg>
+</div>
+<h2 class="text-lg font-semibold text-charcoal mb-2">Persetujuan lebih jelas</h2>
+<p class="text-sm text-muted leading-relaxed">
+            Pantau status pengajuan reservasi langsung mulai dari verifikasi admin hingga konfirmasi ruangan siap.
+          </p>
+</div>
+</div>
+</section>
+<!-- END: ValueSection -->
+<!-- BEGIN: HowItWorksSection -->
+<section aria-label="Tata Cara Reservasi Ruangan" class="py-24 px-6 bg-canvas" id="cara-kerja">
+<div class="max-w-5xl mx-auto">
+<!-- Judul Section -->
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="text-3xl font-semibold text-charcoal tracking-tight">
+            Tiga langkah mudah reservasi ruangan
+          </h2>
+<p class="mt-3 text-muted text-base">
+            Alur pengajuan dirancang sistematis untuk efisiensi seluruh peminjam fasilitas dan bagian administrasi.
+          </p>
+</div>
+<!-- 3 Kartu Langkah Bernomor -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Langkah 01 -->
+<div class="bg-white p-8 rounded-card border border-line shadow-xs flex flex-col justify-between">
+<div>
+<span class="inline-block px-3 py-1 bg-brand-subtle text-brand text-xs font-semibold rounded-md mb-6 tracking-wide">
+                LANGKAH 01
+              </span>
+<h3 class="text-xl font-semibold text-charcoal mb-3">Pilih ruangan</h3>
+<p class="text-muted text-sm leading-relaxed">
+                Cari ruang rapat, kelas, atau laboratorium sesuai kebutuhan kapasitas dan fasilitas pendukung.
+              </p>
+</div>
+<div class="mt-8 pt-4 border-t border-slate-100 text-xs text-slate-400 font-medium">
+              Filter kapasitas &amp; fasilitas
+            </div>
+</div>
+<!-- Langkah 02 -->
+<div class="bg-white p-8 rounded-card border border-line shadow-xs flex flex-col justify-between">
+<div>
+<span class="inline-block px-3 py-1 bg-brand-subtle text-brand text-xs font-semibold rounded-md mb-6 tracking-wide">
+                LANGKAH 02
+              </span>
+<h3 class="text-xl font-semibold text-charcoal mb-3">Tentukan jadwal</h3>
+<p class="text-muted text-sm leading-relaxed">
+                Masukkan tanggal dan rentang jam kegiatan tanpa khawatir terjadi jadwal ganda.
+              </p>
+</div>
+<div class="mt-8 pt-4 border-t border-slate-100 text-xs text-slate-400 font-medium">
+              Pengecekan slot otomatis
+            </div>
+</div>
+<!-- Langkah 03 -->
+<div class="bg-white p-8 rounded-card border border-line shadow-xs flex flex-col justify-between">
+<div>
+<span class="inline-block px-3 py-1 bg-brand-subtle text-brand text-xs font-semibold rounded-md mb-6 tracking-wide">
+                LANGKAH 03
+              </span>
+<h3 class="text-xl font-semibold text-charcoal mb-3">Tunggu persetujuan</h3>
+<p class="text-muted text-sm leading-relaxed">
+                Tim pengelola fasilitas meninjau dan memberikan konfirmasi langsung ke akun Anda.
+              </p>
+</div>
+<div class="mt-8 pt-4 border-t border-slate-100 text-xs text-slate-400 font-medium">
+              Notifikasi pembaruan status
+            </div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: HowItWorksSection -->
+<!-- BEGIN: FeaturedFacilitiesSection -->
+<section aria-label="Daftar Fasilitas Unggulan" class="py-24 px-6 bg-white border-t border-line" id="fasilitas">
+<div class="max-w-6xl mx-auto">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-14">
+<div>
+<h2 class="text-3xl font-semibold text-charcoal tracking-tight">
+              Fasilitas pilihan untuk kegiatan Anda
+            </h2>
+<p class="mt-2 text-muted text-base">
+              Lihat beberapa ruangan yang sering digunakan untuk kuliah umum, rapat, dan praktikum.
+            </p>
+</div>
+<div class="mt-4 md:mt-0">
+<a class="text-sm font-medium text-brand hover:underline inline-flex items-center gap-1.5" href="#fasilitas">
+              Lihat seluruh katalog 
+              <span aria-hidden="true">→</span>
+</a>
+</div>
+</div>
+<!-- 3 Kartu Fasilitas Realistis -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Fasilitas 1: Ruang Rapat Eksekutif A -->
+<article class="bg-white rounded-card border border-line overflow-hidden shadow-xs hover:shadow-md transition-shadow duration-200 flex flex-col">
+<div class="h-52 w-full overflow-hidden relative bg-slate-100">
+<img alt="Foto Ruang Rapat Eksekutif A" class="w-full h-full object-cover" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJIyAeqyN2U56YiefjErA3n_U6sJKfecnXKSnpztd57AlmK0LxMaU-pqSeuorGXvMLOmAnDAFs2uQMwuBRzG9aQCMZryzUGtD-BOVl73tvib7zoVY-omfcyWhX_3yJ6d6nCXaC2hk_KVmzyBND0HIhTK4El4EtE_vnSvau9MBAPMxxo2MYcuphZG42tqcmpwRIa6R5BUS-fWetA4UyHPtdmGp1VIMvVC6UrjQNOus"/>
+<span class="absolute top-3 right-3 bg-white/90 text-charcoal text-xs font-semibold px-2.5 py-1 rounded-md border border-slate-200/60">
+                14 Orang
+              </span>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between">
+<div>
+<p class="text-xs font-medium text-muted uppercase tracking-wider mb-1">Gedung A · Lantai 2</p>
+<h3 class="text-lg font-semibold text-charcoal mb-3">Ruang Rapat Eksekutif A</h3>
+<div class="text-xs text-muted space-y-1.5 mb-6">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+<span>Smart TV 65", Konferensi Video, Wi-Fi 6</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+<span>Papan tulis kaca &amp; sistem audio meja</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 px-3 rounded-button border border-line text-sm font-medium text-charcoal hover:bg-slate-50 transition-colors" type="button">
+                Lihat Detail
+              </button>
+</div>
+</article>
+<!-- Fasilitas 2: Auditorium & Teater Mini 01 -->
+<article class="bg-white rounded-card border border-line overflow-hidden shadow-xs hover:shadow-md transition-shadow duration-200 flex flex-col">
+<div class="h-52 w-full overflow-hidden relative bg-slate-100">
+<img alt="Foto Auditorium &amp; Teater Mini 01" class="w-full h-full object-cover" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwhu3C54tQTCHZITnfpxfXQuuaTjlmPwJN_LEPS7vw6ulr_1IicXfCntI9kDZRb4K-cXRYdV8-ZdoEyCNIhsNOE3D5sp0ldO6X5fOOErt2k2KenI2TW-uQjq2NlAcv3f5heEefrJ7RXGRgZN01vt7ghUky1695b0qfbCcoFaiiaq1Sb6Gjol_802AmoMMizPfxQ-RWZEofZwlsEbtMJqoMxYuHkN78SWOy1mNbHjA"/>
+<span class="absolute top-3 right-3 bg-white/90 text-charcoal text-xs font-semibold px-2.5 py-1 rounded-md border border-slate-200/60">
+                80 Orang
+              </span>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between">
+<div>
+<p class="text-xs font-medium text-muted uppercase tracking-wider mb-1">Gedung B · Lantai 1</p>
+<h3 class="text-lg font-semibold text-charcoal mb-3">Auditorium &amp; Teater Mini 01</h3>
+<div class="text-xs text-muted space-y-1.5 mb-6">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+<span>Proyektor Laser, Panggung, Sound System</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+<span>Kursi berundak akustik &amp; mic wireless</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 px-3 rounded-button border border-line text-sm font-medium text-charcoal hover:bg-slate-50 transition-colors" type="button">
+                Lihat Detail
+              </button>
+</div>
+</article>
+<!-- Fasilitas 3: Laboratorium Komputer Terpadu -->
+<article class="bg-white rounded-card border border-line overflow-hidden shadow-xs hover:shadow-md transition-shadow duration-200 flex flex-col">
+<div class="h-52 w-full overflow-hidden relative bg-slate-100">
+<img alt="Foto Laboratorium Komputer Terpadu" class="w-full h-full object-cover" loading="lazy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBelMLOJBwIafQ0wxaK5hqfqxJU99LNTg0tdPMH24MKQ4wkT6WWczrKKaFR7ksiQkBn6g05JCEpLhWy0RGLTenBP9sXLGklb0wseKjaI8OXsppxiZctKzt380lTviWegAADIi3s9nGgQswugAf4qNn0tgeCviF3Gp8uVDzJRndjbSBNj0pjh8xRRxz0o1bQIo95LpIAH6OPfNDn-PT65P5kKJKyuLZQQ8QrI0KZLIs"/>
+<span class="absolute top-3 right-3 bg-white/90 text-charcoal text-xs font-semibold px-2.5 py-1 rounded-md border border-slate-200/60">
+                36 Unit PC
+              </span>
+</div>
+<div class="p-6 flex-grow flex flex-col justify-between">
+<div>
+<p class="text-xs font-medium text-muted uppercase tracking-wider mb-1">Gedung C · Lantai 3</p>
+<h3 class="text-lg font-semibold text-charcoal mb-3">Laboratorium Komputer Terpadu</h3>
+<div class="text-xs text-muted space-y-1.5 mb-6">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+<span>iMac / PC High-Spec, LAN Gigabit, AC</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+<span>Sistem kendali sentral instruktur</span>
+</div>
+</div>
+</div>
+<button class="w-full py-2.5 px-3 rounded-button border border-line text-sm font-medium text-charcoal hover:bg-slate-50 transition-colors" type="button">
+                Lihat Detail
+              </button>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- END: FeaturedFacilitiesSection -->
+<!-- BEGIN: ClosingBannerSection -->
+<section aria-label="Aksi Penutup" class="px-6 py-8">
+<div class="max-w-4xl mx-auto bg-white border border-line rounded-card p-10 md:p-14 text-center shadow-xs">
+<h2 class="text-2xl sm:text-3xl font-semibold text-charcoal tracking-tight">
+          Mulai dengan memilih ruangan yang Anda butuhkan
+        </h2>
+<p class="mt-3 text-muted text-base max-w-xl mx-auto">
+          Ketersediaan terdata transparan untuk seluruh sivitas kampus dan pengelola.
+        </p>
+<div class="mt-8">
+<a class="bg-brand hover:bg-brand-hover text-white px-7 py-3.5 rounded-button font-medium inline-block shadow-sm transition-colors duration-150" href="#fasilitas">
+            Lihat Semua Fasilitas
+          </a>
+</div>
+</div>
+</section>
+<!-- END: ClosingBannerSection -->
+</main>
+<!-- END: MainContent -->
+<!-- BEGIN: MainFooter -->
+<footer class="bg-white border-t border-line mt-12">
+<div class="max-w-6xl mx-auto px-6 pt-12 pb-10">
+<!-- Baris Atas Footer -->
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-slate-100">
+<div class="max-w-sm">
+<img alt="Reservio Logo" class="h-7 w-auto mb-3" src="https://lh3.googleusercontent.com/aida/ALJJyrBflUB2795Su91fPtRwIkvsq0hELWTLLCi157eRlGRoYOofhJaTxG8E5kMsR_wTcee1sGrinz24JiL-hO-kAFN6LFtIIIHXrp9DJCBUtBElwD8FvZOBAiV0hDTuufBdJ2dGdksG6yT6_OnxpzirR77MBDys81UXE4jjAkEttQZVa773A6NgWPghNV4WoNOyomiU2D7LbKH1O_go9JZZFVd3fpK_BTCnmiw_ncEJ8Z2m"/>
+<p class="text-xs text-muted leading-relaxed">
+            Sistem manajemen dan reservasi ruangan kampus &amp; kantor terpadu.
+          </p>
+</div>
+<!-- Navigasi Cepat Footer -->
+<nav aria-label="Navigasi Footer" class="flex flex-wrap gap-x-8 gap-y-3">
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#">Beranda</a>
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#fasilitas">Jelajahi Fasilitas</a>
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#cara-kerja">Panduan</a>
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#kontak">Hubungi Pengelola</a>
+</nav>
+</div>
+<!-- Baris Bawah Footer (Metadata & Copyright) -->
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+<p>© 2025 Reservio. Hak cipta dilindungi.</p>
+<p class="flex items-center gap-1.5">
+<span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+          Waktu Server: Asia/Jakarta (WIB)
+        </p>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+</body></html>

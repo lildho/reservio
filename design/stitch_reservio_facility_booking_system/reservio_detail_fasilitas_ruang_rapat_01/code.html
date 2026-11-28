@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reservio — Sistem Manajemen &amp; Reservasi Ruangan Kampus</title>
+<!-- Font Inter from Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN v3 with Forms & Container Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              DEFAULT: '#2563EB',
+              hover: '#1D4ED8',
+              subtle: '#EFF6FF',
+            },
+            surface: '#FFFFFF',
+            canvas: '#F8FAFC',
+            charcoal: '#111827',
+            muted: '#64748B',
+            line: '#E5E7EB',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          letterSpacing: {
+            tightest: '-0.02em',
+          },
+          borderRadius: {
+            'card': '16px',
+            'button': '12px',
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Base Layout Styles -->
+<style data-purpose="base-styling">
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #F8FAFC;
+      color: #111827;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+<!-- END: Base Layout Styles -->
+<meta content="web_standard" name="shell-type"/></head>
+<body class="min-h-screen flex flex-col bg-canvas text-charcoal">
+<!-- BEGIN: TopNavigation -->
+<header class="sticky top-0 z-50 h-[72px] bg-white border-b border-line shadow-xs">
+<div class="max-w-6xl mx-auto h-full px-6 flex items-center justify-between">
+<!-- Sisi Kiri: Brand Logo -->
+<div class="flex items-center gap-8">
+<a class="flex items-center focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-lg p-0.5" href="/">
+<img alt="Reservio Logo" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida/ALJJyrBflUB2795Su91fPtRwIkvsq0hELWTLLCi157eRlGRoYOofhJaTxG8E5kMsR_wTcee1sGrinz24JiL-hO-kAFN6LFtIIIHXrp9DJCBUtBElwD8FvZOBAiV0hDTuufBdJ2dGdksG6yT6_OnxpzirR77MBDys81UXE4jjAkEttQZVa773A6NgWPghNV4WoNOyomiU2D7LbKH1O_go9JZZFVd3fpK_BTCnmiw_ncEJ8Z2m"/>
+</a>
+<!-- Navigasi Menu Utama -->
+<nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6">
+<a class="text-sm font-semibold text-brand transition-colors" href="#">Beranda</a>
+<a class="text-sm font-medium text-muted hover:text-charcoal transition-colors" href="#fasilitas">Fasilitas</a>
+<a class="text-sm font-medium text-muted hover:text-charcoal transition-colors" href="#cara-kerja">Cara Kerja</a>
+</nav>
+</div>
+<!-- Sisi Kanan: Autentikasi & Aksi Pengguna -->
+<div class="flex items-center gap-3">
+<a class="text-sm font-medium text-charcoal hover:text-brand px-3 py-2 transition-colors" href="#login">
+          Masuk
+        </a>
+<a class="bg-brand hover:bg-brand-hover text-white text-sm font-medium px-5 py-2.5 rounded-button transition-colors duration-150 inline-flex items-center justify-center" href="#fasilitas">
+          Jelajahi Ruangan
+        </a>
+</div>
+</div>
+</header>
+<!-- END: TopNavigation -->
+<!-- BEGIN: MainContent -->
+<main class="flex-grow"><div class="flex flex-col w-full">
+<div class="max-w-[1200px] w-full mx-auto px-6 py-8">
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body-sm text-body-sm text-text-secondary mb-8">
+<a class="hover:text-text-primary transition-colors" href="#">Beranda</a>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<a class="hover:text-text-primary transition-colors" href="#fasilitas">Fasilitas</a>
+<span class="material-symbols-outlined text-[16px] text-outline">chevron_right</span>
+<span class="font-label-md text-label-md text-text-primary">Detail Fasilitas</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<div class="lg:col-span-7 flex flex-col gap-6 min-w-0">
+<div class="flex flex-col gap-4">
+<div class="w-full aspect-[16/10] rounded-xl overflow-hidden bg-surface-container-low shadow-sm">
+<img alt="Ruang Rapat 01" class="w-full h-full object-cover transition-opacity duration-300" id="main-facility-photo" src="https://lh3.googleusercontent.com/aida/ALJJyrAuFgjTDpqstKJ9Mqh_KD2BZv7Myh9RYCtkhUYgty_mZx6KgqeEi8WZgbVvnO79cfTI1Jgne0ENbyCnxlwxU3VM0d_cnKutXKh3uNWFPlB1HBb4WBJ5Bjigxx8_D8OLXYdaFuriCErMVclUPdjGt_lmD60DDFRgv-TKJFVWHC2gfyaK-kEzzS2dc17Z_24pMVwkdjlGlnBbarblxtNlC7CP7otSYO6dz60cpfWvfBPN"/>
+</div>
+<div class="grid grid-cols-3 sm:grid-cols-4 gap-3">
+<button class="thumb-btn aspect-[16/10] rounded-lg overflow-hidden bg-surface-container-low shadow-sm opacity-100 transition-all hover:opacity-100 focus:outline-none" onclick="setMainPhoto('https://lh3.googleusercontent.com/aida/ALJJyrAuFgjTDpqstKJ9Mqh_KD2BZv7Myh9RYCtkhUYgty_mZx6KgqeEi8WZgbVvnO79cfTI1Jgne0ENbyCnxlwxU3VM0d_cnKutXKh3uNWFPlB1HBb4WBJ5Bjigxx8_D8OLXYdaFuriCErMVclUPdjGt_lmD60DDFRgv-TKJFVWHC2gfyaK-kEzzS2dc17Z_24pMVwkdjlGlnBbarblxtNlC7CP7otSYO6dz60cpfWvfBPN', this)" type="button">
+<img alt="Tampilan utama Ruang Rapat 01" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrAuFgjTDpqstKJ9Mqh_KD2BZv7Myh9RYCtkhUYgty_mZx6KgqeEi8WZgbVvnO79cfTI1Jgne0ENbyCnxlwxU3VM0d_cnKutXKh3uNWFPlB1HBb4WBJ5Bjigxx8_D8OLXYdaFuriCErMVclUPdjGt_lmD60DDFRgv-TKJFVWHC2gfyaK-kEzzS2dc17Z_24pMVwkdjlGlnBbarblxtNlC7CP7otSYO6dz60cpfWvfBPN"/>
+</button>
+<button class="thumb-btn aspect-[16/10] rounded-lg overflow-hidden bg-surface-container-low shadow-sm opacity-70 transition-all hover:opacity-100 focus:outline-none" onclick="setMainPhoto('placeholder', this)" type="button">
+<img class="w-full h-full object-cover" data-alt="Sudut pandang lain dari ruang rapat modern kampus dengan meja kayu panjang, kursi ergonomis abu-abu gelap, layar presentasi besar di dinding, dan pencahayaan alami dari jendela kaca lebar yang menghadap taman hijau kampus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrjelFZtQKO010mV2klKJQHs-pVG0n3bcOPXbmCNN7zNL3lGZNVoUzhR0598Td6oNM9Ot-xZqsSiyNQbIqep3TpFvcS9KzusQSQXu0TWjcJCZBlr_Us6JBRuFo9iEtgCzBTGZh-GZ97E2J2utCFqWxOESQU1GGNNXlPCpBFPl-nAm1UayJ2bqXyxNDtKq91-DK8Z83WPwamS1WSqQz6uBJ0aL7V7da46SdgDASD2g"/>
+</button>
+<button class="thumb-btn aspect-[16/10] rounded-lg overflow-hidden bg-surface-container-low shadow-sm opacity-70 transition-all hover:opacity-100 focus:outline-none" onclick="setMainPhoto('placeholder', this)" type="button">
+<img class="w-full h-full object-cover" data-alt="Detail area papan tulis kaca dan perangkat konferensi video di dalam ruang rapat minimalis bergaya arsitektur bersih dengan panel akustik netral dan lantai kayu hangat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2vQX39nAZMBLUSgSB1F8P6Os3JHFaP1owy7dDUQrRAMnR3-dHOkwT2ppFHHy7_1l4PXs5RYY5DjmuV2QoHjqaUjvwodWF_tj921g8xgQiKyh-mfIcxRDUBrhAoPjn3J3qmwpL4_W1fXreCBSQUQm-Xh9GVI3XlNv0BrXfnt1ebyT4-1rw0l_Df4maClo2FLrb0Uf6n7Wxc4DynuwTntDEyxwh3NrzDOFHGYnbZVg"/>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4 pt-2">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Ruang Rapat 01</h1>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-low font-label-md text-label-md text-primary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+              Tersedia untuk Reservasi
+            </span>
+</div>
+<p class="font-body-lg text-body-lg text-text-secondary leading-relaxed">
+            Ruang pertemuan modern yang dirancang khusus untuk mendukung rapat tim, diskusi akademik, dan sesi presentasi profesional. Dilengkapi dengan pencahayaan alami yang optimal, tata akustik yang tenang, serta perangkat presentasi terintegrasi untuk kenyamanan kolaborasi Anda.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+<div class="flex items-center gap-3 p-4 rounded-xl bg-surface shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-text-secondary uppercase">Lokasi</p>
+<p class="font-label-lg text-label-lg text-text-primary truncate">Gedung A, Lantai 2</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-4 rounded-xl bg-surface shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">group</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-text-secondary uppercase">Kapasitas</p>
+<p class="font-label-lg text-label-lg text-text-primary truncate">12 orang</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-4 rounded-xl bg-surface shadow-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">meeting_room</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-text-secondary uppercase">Jenis Ruangan</p>
+<p class="font-label-lg text-label-lg text-text-primary truncate">Ruang Rapat</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 w-full">
+<div class="bg-surface rounded-xl shadow-md p-6 sm:p-7 flex flex-col gap-5 sticky top-24">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-text-primary">Periksa Ketersediaan &amp; Ajukan</h2>
+<p class="font-body-sm text-body-sm text-text-secondary mt-1">Pilih tanggal dan rentang waktu penggunaan ruangan.</p>
+</div>
+<form class="flex flex-col gap-4" id="reservation-form" onsubmit="handleReservationSubmit(event)">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-text-primary" for="tanggal">Tanggal</label>
+<div class="relative">
+<input class="w-full h-[42px] px-3.5 pr-10 rounded-lg bg-surface-container-low font-body-md text-body-md text-text-primary focus:outline-none cursor-pointer" id="tanggal" onclick="toggleDateNote()" readonly="" type="text" value="15 Mei 2025"/>
+<span class="material-symbols-outlined text-[20px] text-text-secondary absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">calendar_today</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-text-primary" for="waktu-mulai">Waktu Mulai</label>
+<select class="w-full h-[42px] px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-text-primary focus:outline-none" id="waktu-mulai" onchange="checkScheduleConflict()">
+<option value="08:00">08:00 WIB</option>
+<option selected="" value="09:00">09:00 WIB</option>
+<option value="10:00">10:00 WIB</option>
+<option value="11:00">11:00 WIB</option>
+<option value="13:00">13:00 WIB</option>
+<option value="14:00">14:00 WIB</option>
+<option value="15:00">15:00 WIB</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-lg text-label-lg text-text-primary" for="waktu-selesai">Waktu Selesai</label>
+<select class="w-full h-[42px] px-3 rounded-lg bg-surface-container-low font-body-md text-body-md text-text-primary focus:outline-none" id="waktu-selesai" onchange="checkScheduleConflict()">
+<option value="10:00">10:00 WIB</option>
+<option selected="" value="11:00">11:00 WIB</option>
+<option value="12:00">12:00 WIB</option>
+<option value="13:00">13:00 WIB</option>
+<option value="15:00">15:00 WIB</option>
+<option value="16:00">16:00 WIB</option>
+<option value="17:00">17:00 WIB</option>
+</select>
+</div>
+</div>
+<div class="flex items-start gap-2.5 p-3.5 rounded-lg bg-error-container/60 text-status-danger" id="conflict-alert">
+<span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5">error</span>
+<p class="font-body-sm text-body-sm font-medium">Jadwal tidak tersedia. Silakan pilih waktu lain.</p>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary leading-relaxed">
+              Slot waktu akan terkunci secara otomatis untuk reservasi berstatus Menunggu Persetujuan dan Disetujui.
+            </p>
+<button class="w-full h-11 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-all active:scale-[0.99] flex items-center justify-center gap-2 shadow-sm" type="submit">
+<span>Ajukan Reservasi</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</form>
+<p class="font-body-sm text-body-sm text-text-secondary text-center">
+            Anda perlu masuk terlebih dahulu untuk mengajukan reservasi.
+            <a class="font-label-md text-label-md text-primary hover:underline ml-1" href="#login">Masuk</a>
+</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  function setMainPhoto(src, btn) {
+    const mainPhoto = document.getElementById('main-facility-photo');
+    if (src && src !== 'placeholder') {
+      mainPhoto.src = src;
+    }
+    document.querySelectorAll('.thumb-btn').forEach(el => {
+      el.classList.remove('opacity-100');
+      el.classList.add('opacity-70');
+    });
+    btn.classList.remove('opacity-70');
+    btn.classList.add('opacity-100');
+  }
+
+  function checkScheduleConflict() {
+    const start = document.getElementById('waktu-mulai').value;
+    const end = document.getElementById('waktu-selesai').value;
+    const alertBox = document.getElementById('conflict-alert');
+    if (start === '09:00' && end === '11:00') {
+      alertBox.classList.remove('hidden');
+    } else if (start >= end) {
+      alertBox.classList.remove('hidden');
+    } else {
+      alertBox.classList.add('hidden');
+    }
+  }
+
+  function handleReservationSubmit(e) {
+    e.preventDefault();
+    checkScheduleConflict();
+  }
+</script></main>
+<!-- END: MainContent -->
+<!-- BEGIN: MainFooter -->
+<footer class="bg-white border-t border-line mt-12">
+<div class="max-w-6xl mx-auto px-6 pt-12 pb-10">
+<!-- Baris Atas Footer -->
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-slate-100">
+<div class="max-w-sm">
+<img alt="Reservio Logo" class="h-7 w-auto mb-3" src="https://lh3.googleusercontent.com/aida/ALJJyrBflUB2795Su91fPtRwIkvsq0hELWTLLCi157eRlGRoYOofhJaTxG8E5kMsR_wTcee1sGrinz24JiL-hO-kAFN6LFtIIIHXrp9DJCBUtBElwD8FvZOBAiV0hDTuufBdJ2dGdksG6yT6_OnxpzirR77MBDys81UXE4jjAkEttQZVa773A6NgWPghNV4WoNOyomiU2D7LbKH1O_go9JZZFVd3fpK_BTCnmiw_ncEJ8Z2m"/>
+<p class="text-xs text-muted leading-relaxed">
+            Sistem manajemen dan reservasi ruangan kampus &amp; kantor terpadu.
+          </p>
+</div>
+<!-- Navigasi Cepat Footer -->
+<nav aria-label="Navigasi Footer" class="flex flex-wrap gap-x-8 gap-y-3">
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#">Beranda</a>
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#fasilitas">Jelajahi Fasilitas</a>
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#cara-kerja">Panduan</a>
+<a class="text-sm text-muted hover:text-charcoal transition-colors" href="#kontak">Hubungi Pengelola</a>
+</nav>
+</div>
+<!-- Baris Bawah Footer (Metadata & Copyright) -->
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+<p>© 2025 Reservio. Hak cipta dilindungi.</p>
+<p class="flex items-center gap-1.5">
+<span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+          Waktu Server: Asia/Jakarta (WIB)
+        </p>
+</div>
+</div>
+</footer>
+<!-- END: MainFooter -->
+</body></html>

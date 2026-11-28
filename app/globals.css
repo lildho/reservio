@@ -1,0 +1,217 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/*
+ * Reservio design tokens — single source of truth.
+ * Values come from prd.md §12.2 and design/.../reservio_clean_workspace/DESIGN.md.
+ * Decision D1 (IMPLEMENTATION_LOG.md): one primary (#2563EB); the only extra
+ * tint is brand-subtle #EFF6FF. Status tints are derived with opacity
+ * (e.g. bg-success/10), never with new hex values.
+ * Light theme only (mockups define no dark mode).
+ */
+
+@theme inline {
+  /* Font: Inter only (next/font sets --font-inter on <html>). */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* shadcn semantic colors -> Reservio tokens */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Reservio status colors */
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-neutral: var(--neutral);
+  --color-brand-subtle: var(--brand-subtle);
+
+  /* Radius: inputs/buttons 10–12px, cards/modals 16px, badges full */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 9999px;
+
+  /* Soft elevation from DESIGN.md */
+  --shadow-card: 0 1px 3px rgb(0 0 0 / 0.05), 0 4px 6px -1px rgb(0 0 0 / 0.03);
+
+  /* Typography scale from DESIGN.md */
+  --text-display: 2.25rem;
+  --text-display--line-height: 2.75rem;
+  --text-display--font-weight: 700;
+  --text-display--letter-spacing: -0.02em;
+  --text-headline-lg: 1.875rem;
+  --text-headline-lg--line-height: 2.375rem;
+  --text-headline-lg--font-weight: 600;
+  --text-headline-lg--letter-spacing: -0.02em;
+  --text-headline-lg-mobile: 1.5rem;
+  --text-headline-lg-mobile--line-height: 2rem;
+  --text-headline-lg-mobile--font-weight: 600;
+  --text-headline-lg-mobile--letter-spacing: -0.02em;
+  --text-headline-md: 1.375rem;
+  --text-headline-md--line-height: 1.75rem;
+  --text-headline-md--font-weight: 600;
+  --text-headline-sm: 1.125rem;
+  --text-headline-sm--line-height: 1.5rem;
+  --text-headline-sm--font-weight: 600;
+  --text-body-sm: 0.8125rem;
+  --text-body-sm--line-height: 1.125rem;
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--font-weight: 600;
+  --text-label-sm--letter-spacing: 0.02em;
+}
+
+:root {
+  --background: #f3f7fd;
+  --foreground: #111827;
+  --card: #ffffff;
+  --card-foreground: #111827;
+  --popover: #ffffff;
+  --popover-foreground: #111827;
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+  --secondary: #eff6ff;
+  --secondary-foreground: #2563eb;
+  --muted: #f8fafc;
+  --muted-foreground: #64748b;
+  --accent: #eff6ff;
+  --accent-foreground: #2563eb;
+  --destructive: #dc2626;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #2563eb;
+
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --neutral: #64748b;
+  --brand-subtle: #eff6ff;
+
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/*
+ * App background: soft blue wash instead of plain white (UI polish, 2026-11-28).
+ * Cards stay white so content keeps contrast.
+ */
+@utility bg-app {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(60rem 32rem at 100% -10%, color-mix(in oklab, var(--primary) 10%, transparent), transparent 70%),
+    radial-gradient(48rem 28rem at -10% 105%, color-mix(in oklab, var(--primary) 6%, transparent), transparent 70%);
+  background-attachment: fixed;
+}
+
+/* Subtle motion. Kept short; everything is disabled for reduced motion. */
+@keyframes rs-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@keyframes rs-fade-only {
+  from {
+    opacity: 0;
+  }
+}
+@utility animate-fade-in {
+  animation: rs-fade-in 280ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+/* Skeletons appear only if loading takes a moment, so fast navigations do not flash. */
+@utility animate-delayed-fade {
+  animation: rs-fade-only 200ms ease-out 150ms both;
+}
+@utility card-hover {
+  transition:
+    transform 200ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    box-shadow 200ms ease-out,
+    border-color 200ms ease-out;
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px -12px color-mix(in oklab, var(--primary) 30%, transparent), 0 2px 6px rgb(0 0 0 / 0.04);
+  }
+  &:active {
+    transform: translateY(0) scale(0.995);
+  }
+}
+
+/*
+ * Page transitions (React <ViewTransition default="page"> around page
+ * content in AppShell / public layout): old content fades out quickly, new
+ * content fades in with a small upward slide. The sidebar and header are
+ * outside the named group and stay put.
+ */
+::view-transition-old(.page) {
+  animation: 120ms ease-out both rs-vt-out;
+}
+::view-transition-new(.page) {
+  animation: 260ms cubic-bezier(0.2, 0.7, 0.2, 1) 60ms both rs-fade-in;
+}
+::view-transition-group(.page) {
+  animation-duration: 260ms;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 160ms;
+}
+@keyframes rs-vt-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  .animate-fade-in,
+  .animate-delayed-fade {
+    animation: none;
+  }
+  .card-hover,
+  .card-hover:hover,
+  .card-hover:active {
+    transform: none;
+    transition: none;
+  }
+}

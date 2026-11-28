@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary-fixed-variant":"#38485d","status-danger":"#DC2626","surface-container-high":"#e1e8fd","on-tertiary-fixed":"#360f00","on-secondary-container":"#54647a","on-secondary":"#ffffff","surface-container-highest":"#dce2f7","on-background":"#141b2b","on-primary-fixed":"#00174b","border":"#E5E7EB","on-secondary-fixed":"#0b1c30","status-neutral":"#64748B","primary-container":"#2563eb","secondary":"#505f76","secondary-container":"#d0e1fb","tertiary-fixed-dim":"#ffb596","on-surface-variant":"#434655","text-primary":"#111827","error-container":"#ffdad6","on-surface":"#141b2b","on-primary":"#ffffff","on-tertiary-container":"#ffede6","status-warning":"#D97706","status-success":"#16A34A","on-tertiary":"#ffffff","tertiary-fixed":"#ffdbcd","secondary-fixed":"#d3e4fe","surface-container-lowest":"#ffffff","error":"#ba1a1a","app-bg":"#F8FAFC","surface-dim":"#d3daef","background":"#f9f9ff","outline-variant":"#c3c6d7","primary-fixed":"#dbe1ff","on-error-container":"#93000a","surface-bright":"#f9f9ff","surface-container-low":"#f1f3ff","primary":"#004ac6","tertiary-container":"#bc4800","outline":"#737686","inverse-surface":"#293040","surface-variant":"#dce2f7","on-primary-fixed-variant":"#003ea8","on-tertiary-fixed-variant":"#7d2d00","surface-tint":"#0053db","secondary-fixed-dim":"#b7c8e1","inverse-on-surface":"#edf0ff","inverse-primary":"#b4c5ff","on-error":"#ffffff","text-secondary":"#64748B","primary-fixed-dim":"#b4c5ff","on-primary-container":"#eeefff","surface":"#FFFFFF","tertiary":"#943700","surface-container":"#e9edff"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"space-xs":"0.25rem","space-lg":"1.5rem","gutter-mobile":"1rem","space-xl":"2rem","margin-mobile":"1rem",gutter:"1.5rem","space-md":"1rem",margin:"2rem","space-sm":"0.5rem"},fontFamily:{"body-sm":["Inter"],display:["Inter"],"headline-lg":["Inter"],"body-md":["Inter"],"body-lg":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"headline-lg-mobile":["Inter"],"label-sm":["Inter"],"label-lg":["Inter"],"headline-sm":["Inter"]},fontSize:{"body-sm":["13px",{lineHeight:"18px",fontWeight:"400"}],display:["36px",{lineHeight:"44px",fontWeight:"700"}],"headline-lg":["30px",{lineHeight:"38px",fontWeight:"600"}],"body-md":["14px",{lineHeight:"20px",fontWeight:"400"}],"body-lg":["16px",{lineHeight:"24px",fontWeight:"400"}],"headline-md":["22px",{lineHeight:"28px",fontWeight:"600"}],"label-md":["12px",{lineHeight:"16px",fontWeight:"500"}],"headline-lg-mobile":["24px",{lineHeight:"32px",fontWeight:"600"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.02em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",fontWeight:"500"}],"headline-sm":["18px",{lineHeight:"24px",fontWeight:"600"}]}}}};</script></head><body class="bg-app-bg text-on-surface font-body-md text-body-md min-h-screen antialiased"><aside class="fixed left-0 top-0 h-full w-[248px] bg-surface border-r border-border z-50 flex flex-col justify-between"><div class="flex flex-col"><div class="h-[72px] px-space-lg flex items-center border-b border-border"><img alt="Reservio official logo horizontal lockup with blue doorway symbol and lowercase text" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCZIvGL6yeBMYx1MV_E6UPjX3k5qnYVUgmsb_856M1pcyW5P69uEaWHFF3ab1cs5Kw42-Egk37emsEZ9Qa6J5liGeRHKfLLC3mkEftjLhcepXnOI58GmQfOlaY67dHtzUO6o4dIcNiGDNw3MIxekipWys0_4Y4vAR6yNYJ05kjBqqOuCs77Cysp7v1hRQB79fAIevr5QpO-4FmZDN0DthmsC6_yMPt_f9yn7__8Ilbo"/><span class="ml-2 font-headline-sm text-headline-sm text-text-primary tracking-tight font-semibold">Reservio</span></div><div class="px-space-md py-space-sm"><div class="px-space-sm pt-space-md pb-space-xs"><span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary">Menu Admin</span></div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary font-label-lg shadow-sm"><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="ringkasan" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="font-label-lg text-label-lg">Ringkasan</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="kelola-fasilitas" href="#"><span class="material-symbols-outlined text-[20px]">meeting_room</span><span class="font-label-lg text-label-lg">Kelola Fasilitas</span></a><a class="flex items-center gap-3 px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reservasi" href="#"><span class="material-symbols-outlined text-[20px]">event_available</span><span class="font-label-lg text-label-lg">Reservasi</span></a><a class="flex items-center justify-between px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notifikasi" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="font-label-lg text-label-lg">Notifikasi</span></div><span class="px-2 py-0.5 rounded-full bg-status-danger text-on-primary font-label-sm text-label-sm">3</span></a></nav></div></div><div class="p-space-md border-t border-border bg-surface"><div class="flex items-center justify-between gap-2 p-2 rounded-lg bg-surface-container-low"><div class="flex items-center gap-2.5 min-w-0"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-text-primary truncate font-semibold">Dr. Budi Setiawan</span><div class="flex items-center gap-1.5"><span class="font-label-sm text-label-sm text-text-secondary truncate">Admin Fasilitas</span><span class="px-1.5 py-0.2 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[10px] uppercase font-bold tracking-tight">Administrator</span></div></div></div><a class="text-text-secondary hover:text-status-danger p-1 rounded transition-colors shrink-0" data-path="login" href="#" title="Keluar"><span class="material-symbols-outlined text-[20px]">logout</span></a></div></div></aside><div class="pl-[248px]"><header class="fixed top-0 left-[248px] right-0 h-[72px] bg-surface border-b border-border z-40 px-space-xl flex items-center justify-between"><div class="flex items-center gap-2 text-text-secondary font-label-lg text-label-lg"><span class="text-text-secondary">Admin</span><span class="material-symbols-outlined text-[16px] text-text-secondary">chevron_right</span><span class="text-text-primary font-semibold">Ringkasan</span></div><div class="flex items-center gap-6"><div class="flex items-center gap-2 text-text-secondary font-label-md text-label-md bg-surface-container-low px-3 py-1.5 rounded-lg"><span class="material-symbols-outlined text-[18px]">schedule</span><span>Asia/Jakarta (WIB)</span></div><a class="relative p-2 text-text-secondary hover:text-text-primary rounded-lg transition-colors" data-path="notifikasi" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-status-danger ring-2 ring-surface"></span></a><div class="h-6 w-[1px] bg-border"></div><div class="flex items-center gap-3"><div class="flex flex-col text-right"><span class="font-label-md text-label-md text-text-primary font-medium">Dr. Budi Setiawan</span><span class="font-label-sm text-label-sm text-text-secondary">Administrator</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-[72px] bg-app-bg min-h-screen"><div class="flex flex-col w-full">
+<!-- Dynamic shell synchronization script -->
+<script>
+    (function syncShell() {
+      // Update top bar breadcrumbs
+      const breadcrumbContainer = document.querySelector('header .font-label-lg');
+      if (breadcrumbContainer) {
+        breadcrumbContainer.innerHTML = `
+          <span class="text-text-secondary">Admin</span>
+          <span class="material-symbols-outlined text-[16px] text-text-secondary">chevron_right</span>
+          <span class="text-text-primary font-semibold">Kelola Fasilitas</span>
+        `;
+      }
+
+      // Sync active sidebar state
+      const navLinks = document.querySelectorAll('aside nav a');
+      navLinks.forEach(link => {
+        const path = link.getAttribute('data-path');
+        if (path === 'kelola-fasilitas') {
+          link.className = 'flex items-center gap-3 px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg shadow-sm transition-colors';
+        } else if (path) {
+          link.className = 'flex items-center justify-between px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg';
+          if (path !== 'notifikasi') {
+            link.className = 'flex items-center gap-3 px-space-md py-2.5 rounded-lg text-text-secondary hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg';
+          }
+        }
+      });
+    })();
+  </script>
+<!-- Main Content Container with standard 32px desktop gutters -->
+<div class="p-space-xl flex flex-col gap-space-lg max-w-[1440px] w-full mx-auto">
+<!-- Header & Primary Action CTA -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="flex flex-col gap-1.5 min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-text-secondary font-semibold">Panel Kelola Sistem</span>
+<span class="w-1 h-1 rounded-full bg-text-secondary"></span>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-primary-container font-semibold">Manajemen Fasilitas</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-text-primary tracking-tight">Kelola Fasilitas</h1>
+<p class="font-body-md text-body-md text-text-secondary">Atur informasi ruangan yang tersedia untuk reservasi civitas kampus.</p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<button class="flex items-center gap-2 bg-primary-container hover:bg-primary text-on-primary px-4 py-2.5 rounded-xl font-label-lg text-label-lg transition-all shadow-sm active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-primary-container/40" id="btnTambahFasilitas">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>Tambah Fasilitas</span>
+</button>
+</div>
+</div>
+<!-- Metrics Strip -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<!-- Total Fasilitas -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-medium">Total Fasilitas</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[18px]">meeting_room</span>
+</div>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-display text-display text-text-primary">18</span>
+<span class="font-body-md text-body-md text-text-secondary">Ruangan Terdaftar</span>
+</div>
+</div>
+<!-- Fasilitas Aktif -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-medium">Fasilitas Aktif</span>
+<span class="px-2.5 py-0.5 rounded-full bg-[#DCFCE7] text-status-success font-label-sm text-label-sm font-semibold">Siap Pakai</span>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-display text-display text-text-primary">16</span>
+<span class="font-body-md text-body-md text-text-secondary">Ruang Reservasi</span>
+</div>
+</div>
+<!-- Fasilitas Nonaktif -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-medium">Fasilitas Nonaktif</span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-status-neutral font-label-sm text-label-sm font-semibold">Tersuspend</span>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-display text-display text-text-primary">2</span>
+<span class="font-body-md text-body-md text-text-secondary">Ruang Terbatas</span>
+</div>
+</div>
+<!-- Rata-rata Kapasitas -->
+<div class="bg-surface p-space-lg rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-medium">Rata-rata Kapasitas</span>
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-text-secondary">
+<span class="material-symbols-outlined text-[18px]">group</span>
+</div>
+</div>
+<div class="mt-3 flex items-baseline gap-2">
+<span class="font-display text-display text-text-primary">42</span>
+<span class="font-body-md text-body-md text-text-secondary">Orang / Ruang</span>
+</div>
+</div>
+</div>
+<!-- Table Container & Toolbar -->
+<div class="bg-surface rounded-xl shadow-sm flex flex-col">
+<!-- Toolbar Filter & Search Controls -->
+<div class="p-space-lg flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3 bg-surface rounded-t-xl">
+<!-- Search bar -->
+<div class="relative flex-1 min-w-[280px]">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-text-secondary text-[20px] pointer-events-none">search</span>
+<input class="w-full h-[42px] pl-10 pr-4 rounded-xl bg-surface text-text-primary placeholder:text-[#94A3B8] font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary-container/40 focus:bg-surface transition-all bg-surface-container-low/50" id="tableSearchInput" placeholder="Cari nama atau lokasi fasilitas..." type="text"/>
+</div>
+<!-- Filters group -->
+<div class="flex flex-wrap items-center gap-3">
+<!-- Kategori Dropdown -->
+<div class="relative">
+<select class="h-[42px] pl-3.5 pr-8 rounded-xl bg-surface-container-low/60 text-text-primary font-label-lg text-label-lg appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-container/40 pr-9 transition-colors" id="filterKategori">
+<option value="Semua">Semua Kategori</option>
+<option value="Ruang Rapat">Ruang Rapat</option>
+<option value="Auditorium &amp; Kelas">Auditorium &amp; Kelas</option>
+<option value="Laboratorium">Laboratorium</option>
+<option value="Ruang Diskusi">Ruang Diskusi</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-text-secondary text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Status Dropdown -->
+<div class="relative">
+<select class="h-[42px] pl-3.5 pr-8 rounded-xl bg-surface-container-low/60 text-text-primary font-label-lg text-label-lg appearance-none cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary-container/40 pr-9 transition-colors" id="filterStatus">
+<option value="Semua">Semua Status</option>
+<option value="Aktif">Aktif</option>
+<option value="Tidak Aktif">Tidak Aktif</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-text-secondary text-[18px] pointer-events-none">expand_more</span>
+</div>
+<!-- Refresh Button -->
+<button class="h-[42px] w-[42px] flex items-center justify-center rounded-xl bg-surface-container-low/60 hover:bg-surface-container-high text-text-secondary hover:text-text-primary transition-colors focus:outline-none" id="btnRefresh" title="Segarkan Data">
+<span class="material-symbols-outlined text-[20px]">refresh</span>
+</button>
+</div>
+</div>
+<!-- Data Table View -->
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left font-body-md text-body-md border-collapse">
+<thead>
+<tr class="bg-surface-container-low/40">
+<th class="py-3.5 px-space-lg font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-semibold" scope="col">Fasilitas</th>
+<th class="py-3.5 px-space-md font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-semibold" scope="col">Lokasi</th>
+<th class="py-3.5 px-space-md font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-semibold" scope="col">Kapasitas</th>
+<th class="py-3.5 px-space-md font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-semibold" scope="col">Status</th>
+<th class="py-3.5 px-space-lg font-label-sm text-label-sm uppercase tracking-wider text-text-secondary font-semibold text-right" scope="col">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y-0" id="tableBody">
+<!-- Row 1: Ruang Rapat 01 -->
+<tr class="hover:bg-app-bg transition-colors group">
+<td class="py-3.5 px-space-lg">
+<div class="flex items-center gap-3.5">
+<img class="w-12 h-10 object-cover rounded-lg shrink-0 shadow-sm" data-alt="Modern university meeting room with large timber oak table, comfortable dark ergonomic chairs, floor to ceiling windows showing campus garden greenery, warm natural sunlight, clean architectural minimalist aesthetic, soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxVyLAT1CyP93tSNykTH_ZykVcbKOGTm3xMi6d1XGITutjh00uPEkrjZhI-FRztHRX-PmT3odKEyu7J1vBCENChhqtY1gHUzyv_mKzDtNsL61bqy4m3xwPW_qHMx43cPP_x3lJjDbOSmDVZJk01pPTDG22ddo2b7AkXRd0FdbBxGhxgDeXp_2Pdwg6uZr195qWBFVo-BSX_D-UcNEe3ej6mSPcfXusshDAMz8oW8Y"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-semibold truncate group-hover:text-primary-container transition-colors">Ruang Rapat 01</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Ruang Rapat &amp; Seminar</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-1.5 text-text-primary">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">location_on</span>
+<span class="font-body-md text-body-md">Gedung Utama, Lantai 2</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-md text-body-md text-text-primary font-medium">12 Orang</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#DCFCE7] text-status-success font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+                  Aktif
+                </span>
+</td>
+<td class="py-3.5 px-space-lg text-right">
+<div class="inline-flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-text-primary font-label-md text-label-md font-medium transition-colors">
+                    Edit
+                  </button>
+<div class="relative inline-block text-left">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-text-secondary hover:bg-surface-container-high hover:text-text-primary transition-colors focus:outline-none" onclick="toggleMenu(event, 'menu-1')">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<div class="hidden absolute right-0 mt-1 w-40 bg-surface rounded-xl shadow-lg z-30 py-1.5" id="menu-1">
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-text-primary hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">edit</span> Edit Detail
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-warning hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">block</span> Nonaktifkan
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-danger hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">delete</span> Hapus
+                      </button>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 2: Ruang Rapat Eksekutif A -->
+<tr class="hover:bg-app-bg transition-colors group">
+<td class="py-3.5 px-space-lg">
+<div class="flex items-center gap-3.5">
+<img class="w-12 h-10 object-cover rounded-lg shrink-0 shadow-sm" data-alt="Bright high-end executive boardroom with light birch wooden dining length conference table, black swivel chairs, expansive garden window facade, soft ambient ceiling strip lighting, professional and calm setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC14PgYu4qdclwRy0ZZ7rzlguiW48IIwfWpsJcY8Z_YnhOr-XrFlebUbPC62E5ri7tv8HHYiY9ztX3ikLAZfCJ190WAtX3KZCil7v11hGO6rNH9zb6r6UXnfMypeHic291w01USdlgPK8P_VcZLv4Yy1dgy-5yHSU2zpSmt4I5lYj_KeTlT0to-aV6drTx65PYrI47ScX6LnGAUmo8z2XRMSyW_tAEX-2Q_x841hYs"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-semibold truncate group-hover:text-primary-container transition-colors">Ruang Rapat Eksekutif A</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Ruang Rapat Dewan</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-1.5 text-text-primary">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">location_on</span>
+<span class="font-body-md text-body-md">Gedung Utama, Lantai 2 (Sayap Barat)</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-md text-body-md text-text-primary font-medium">25 Orang</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#DCFCE7] text-status-success font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+                  Aktif
+                </span>
+</td>
+<td class="py-3.5 px-space-lg text-right">
+<div class="inline-flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-text-primary font-label-md text-label-md font-medium transition-colors">
+                    Edit
+                  </button>
+<div class="relative inline-block text-left">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-text-secondary hover:bg-surface-container-high hover:text-text-primary transition-colors focus:outline-none" onclick="toggleMenu(event, 'menu-2')">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<div class="hidden absolute right-0 mt-1 w-40 bg-surface rounded-xl shadow-lg z-30 py-1.5" id="menu-2">
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-text-primary hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">edit</span> Edit Detail
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-warning hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">block</span> Nonaktifkan
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-danger hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">delete</span> Hapus
+                      </button>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 3: Auditorium & Teater Mini 01 -->
+<tr class="hover:bg-app-bg transition-colors group">
+<td class="py-3.5 px-space-lg">
+<div class="flex items-center gap-3.5">
+<img class="w-12 h-10 object-cover rounded-lg shrink-0 shadow-sm" data-alt="Curved tiered university lecture hall theater with natural oak amphitheater seating desks, large projection screen, presenter podium on concrete dais, sunny courtyard view through panoramic glass, warm minimalist interior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH-NkdWA8hcZKAEvKBU1IsXT883li8ZfwFmiZ3luiKljwyE4DaBsNcMe8_wzmIvVJfoxnGe6ANBOptHgLcUK6s3me9MHspFr-5MU1FC3Xdo9BQbsdcWK0Cp8QUQSFBVxoR0um7MAGiJMKJN38xjAaOy2WckulxmqV2f4NoBxGgUTFyRJppC2e8xkGGZsYLKo9vI3WKIdJ6ACz2nmkGDkKAGEbwVlPZX_zW0cQ2LKQ"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-semibold truncate group-hover:text-primary-container transition-colors">Auditorium &amp; Teater Mini 01</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Teater &amp; Aula Akademik</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-1.5 text-text-primary">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">location_on</span>
+<span class="font-body-md text-body-md">Gedung B, Lantai 1</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-md text-body-md text-text-primary font-medium">120 Orang</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#DCFCE7] text-status-success font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+                  Aktif
+                </span>
+</td>
+<td class="py-3.5 px-space-lg text-right">
+<div class="inline-flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-text-primary font-label-md text-label-md font-medium transition-colors">
+                    Edit
+                  </button>
+<div class="relative inline-block text-left">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-text-secondary hover:bg-surface-container-high hover:text-text-primary transition-colors focus:outline-none" onclick="toggleMenu(event, 'menu-3')">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<div class="hidden absolute right-0 mt-1 w-40 bg-surface rounded-xl shadow-lg z-30 py-1.5" id="menu-3">
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-text-primary hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">edit</span> Edit Detail
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-warning hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">block</span> Nonaktifkan
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-danger hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">delete</span> Hapus
+                      </button>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 4: Laboratorium Komputer Terpadu -->
+<tr class="hover:bg-app-bg transition-colors group">
+<td class="py-3.5 px-space-lg">
+<div class="flex items-center gap-3.5">
+<img class="w-12 h-10 object-cover rounded-lg shrink-0 shadow-sm" data-alt="Modern university digital media and computer laboratory with rows of sleek dual workstations, dark wooden desktop surfaces, monitor displays with campus logos, large glass windows with sunlight, polished concrete floor." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVQVP7br8B3hoyj0FVndydlZEMs8Gu2U6az5S2OLgff6ILZyv9lWWjAW3S2SciGg5K0HFwx8RqjpOGNj_7pqR1M-vD7HiKPwEdRGHzrP7RnR6OTeliENjTNHld20UAiuOLlzEN-QryGoXSrMNj-EvYh3TgFlzQ2rVuoEIMtJz3divv1F3f6bG6Sb2UfCDkomw7IRaOBiYlAcaJwc-MywQJbAbuYrR7JocbS52XJHc"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-semibold truncate group-hover:text-primary-container transition-colors">Laboratorium Komputer Terpadu</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Lab Riset &amp; Multimedia</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-1.5 text-text-primary">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">location_on</span>
+<span class="font-body-md text-body-md">Gedung C, Lantai 3</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-md text-body-md text-text-primary font-medium">36 Unit PC</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#DCFCE7] text-status-success font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+                  Aktif
+                </span>
+</td>
+<td class="py-3.5 px-space-lg text-right">
+<div class="inline-flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-text-primary font-label-md text-label-md font-medium transition-colors">
+                    Edit
+                  </button>
+<div class="relative inline-block text-left">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-text-secondary hover:bg-surface-container-high hover:text-text-primary transition-colors focus:outline-none" onclick="toggleMenu(event, 'menu-4')">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<div class="hidden absolute right-0 mt-1 w-40 bg-surface rounded-xl shadow-lg z-30 py-1.5" id="menu-4">
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-text-primary hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">edit</span> Edit Detail
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-warning hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">block</span> Nonaktifkan
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-danger hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">delete</span> Hapus
+                      </button>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 5: Ruang Diskusi Kolaboratif 03 -->
+<tr class="hover:bg-app-bg transition-colors group">
+<td class="py-3.5 px-space-lg">
+<div class="flex items-center gap-3.5">
+<img class="w-12 h-10 object-cover rounded-lg shrink-0 shadow-sm" data-alt="Cozy modern collaborative study room inside a campus library, glass partition walls, wooden armchairs, small coffee table with books, indoor fiddle leaf fig plant, airy peaceful study atmosphere with bright soft light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4D_efE8FG23ItJhPI8bxRXmhwpBVz7Z4odyuchpgioj--ZwKhHH0FoT4qWG4pAoVdH26AZA_tAuf5b6bF4UN3BTU26z9cOdL3DXi58DS5mWcSwA664DTmuZ3XeHtwERvDEW9-oEpGAcKzmBapi8X-ACpMGtgEt4Z9OldgjN0-wI-pZn5hoAobiV5Mnzs2Te2jef50PhTdzc99zOiAcWxttvxWOcJsgAHiDkSMm-M"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-semibold truncate group-hover:text-primary-container transition-colors">Ruang Diskusi Kolaboratif 03</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Coworking &amp; Group Study</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-1.5 text-text-primary">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">location_on</span>
+<span class="font-body-md text-body-md">Perpustakaan Pusat, Lantai 2</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-md text-body-md text-text-primary font-medium">8 Orang</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#DCFCE7] text-status-success font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+                  Aktif
+                </span>
+</td>
+<td class="py-3.5 px-space-lg text-right">
+<div class="inline-flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-text-primary font-label-md text-label-md font-medium transition-colors">
+                    Edit
+                  </button>
+<div class="relative inline-block text-left">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-text-secondary hover:bg-surface-container-high hover:text-text-primary transition-colors focus:outline-none" onclick="toggleMenu(event, 'menu-5')">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<div class="hidden absolute right-0 mt-1 w-40 bg-surface rounded-xl shadow-lg z-30 py-1.5" id="menu-5">
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-text-primary hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">edit</span> Edit Detail
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-warning hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">block</span> Nonaktifkan
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-danger hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">delete</span> Hapus
+                      </button>
+</div>
+</div>
+</div>
+</td>
+</tr>
+<!-- Row 6: Ruang Seminar D302 (Tidak Aktif) -->
+<tr class="hover:bg-app-bg transition-colors group opacity-90">
+<td class="py-3.5 px-space-lg">
+<div class="flex items-center gap-3.5">
+<img class="w-12 h-10 object-cover rounded-lg shrink-0 shadow-sm grayscale-[30%]" data-alt="Academic seminar classroom with sloped amphitheater wooden tiers, clean whiteboard surface, projector screen hanging from high acoustic ceiling, calm morning daylight filtering through tall windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn2y_jBQWNIhceS1s0RGHFlPTd1AkyDbae7hvAsaRIwR3N-T1EfspNsgu3jB6KiaoDGfNFJh1vGaeXybGhYfPgcmNyJ7a0IhM2RUWLrPXa6IDrmKJZ-V5IFjU6fr2RGKMnwfStFAeLcfeo__2szGuUxjYiX6HFHhpg9gXHmO7SASwNdi2zY658F8McMLqMspgTPBng07_SVOyGCVtJJDilDze-ywHx9nkom3Cm16s"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-text-primary font-semibold truncate group-hover:text-primary-container transition-colors">Ruang Seminar D302</span>
+<span class="font-body-sm text-body-sm text-text-secondary truncate">Ruang Kuliah Umum</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<div class="flex items-center gap-1.5 text-text-primary">
+<span class="material-symbols-outlined text-[16px] text-text-secondary">location_on</span>
+<span class="font-body-md text-body-md">Gedung D, Lantai 3</span>
+</div>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="font-body-md text-body-md text-text-primary font-medium">60 Orang</span>
+</td>
+<td class="py-3.5 px-space-md">
+<span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-surface-container-high text-status-neutral font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-status-neutral"></span>
+                  Tidak Aktif
+                </span>
+</td>
+<td class="py-3.5 px-space-lg text-right">
+<div class="inline-flex items-center justify-end gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high text-text-primary font-label-md text-label-md font-medium transition-colors">
+                    Edit
+                  </button>
+<div class="relative inline-block text-left">
+<button class="w-8 h-8 rounded-lg flex items-center justify-center text-text-secondary hover:bg-surface-container-high hover:text-text-primary transition-colors focus:outline-none" onclick="toggleMenu(event, 'menu-6')">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+<div class="hidden absolute right-0 mt-1 w-40 bg-surface rounded-xl shadow-lg z-30 py-1.5" id="menu-6">
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-text-primary hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">edit</span> Edit Detail
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-success hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> Aktifkan
+                      </button>
+<button class="w-full px-3.5 py-2 text-left font-body-sm text-body-sm text-status-danger hover:bg-app-bg flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px]">delete</span> Hapus
+                      </button>
+</div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer / Pagination -->
+<div class="p-space-lg flex flex-col sm:flex-row items-center justify-between gap-4 bg-surface rounded-b-xl">
+<span class="font-body-sm text-body-sm text-text-secondary">
+          Menampilkan <span class="font-semibold text-text-primary">6</span> dari <span class="font-semibold text-text-primary">18</span> total fasilitas
+        </span>
+<div class="flex items-center gap-1.5">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low/60 hover:bg-surface-container-high text-text-secondary hover:text-text-primary font-label-md text-label-md transition-colors disabled:opacity-50" disabled="">
+            Sebelumnya
+          </button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-semibold flex items-center justify-center shadow-xs">
+            1
+          </button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low/50 hover:bg-surface-container-high text-text-secondary hover:text-text-primary font-label-md text-label-md flex items-center justify-center transition-colors">
+            2
+          </button>
+<button class="w-8 h-8 rounded-lg bg-surface-container-low/50 hover:bg-surface-container-high text-text-secondary hover:text-text-primary font-label-md text-label-md flex items-center justify-center transition-colors">
+            3
+          </button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-low/60 hover:bg-surface-container-high text-text-primary font-label-md text-label-md transition-colors">
+            Berikutnya
+          </button>
+</div>
+</div>
+</div>
+<!-- Empty State Component Preview (Collapsible / Interactive toggle for edge case fidelity) -->
+<div class="bg-surface rounded-xl p-space-xl shadow-sm flex flex-col items-center justify-center text-center py-12">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-text-secondary mb-3">
+<span class="material-symbols-outlined text-[28px]">search_off</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-semibold">Pratinjau: Tidak Ada Fasilitas Ditemukan</h3>
+<p class="font-body-md text-body-md text-text-secondary max-w-md mt-1">
+        Coba sesuaikan kata kunci pencarian atau reset filter untuk menampilkan kembali daftar seluruh fasilitas kampus.
+      </p>
+<button class="mt-4 px-4 py-2 rounded-xl bg-surface-container-low hover:bg-surface-container-high text-primary-container font-label-md text-label-md font-semibold transition-colors flex items-center gap-1.5" onclick="resetFilters()">
+<span class="material-symbols-outlined text-[18px]">restart_alt</span>
+<span>Reset Pencarian</span>
+</button>
+</div>
+</div>
+<!-- Inline Micro-interactions and Menu Scripts -->
+<script>
+    function toggleMenu(event, menuId) {
+      event.stopPropagation();
+      // Close other open menus
+      document.querySelectorAll('[id^="menu-"]').forEach(el => {
+        if (el.id !== menuId) el.classList.add('hidden');
+      });
+      const menu = document.getElementById(menuId);
+      if (menu) menu.classList.toggle('hidden');
+    }
+
+    // Close menus on outside click
+    document.addEventListener('click', () => {
+      document.querySelectorAll('[id^="menu-"]').forEach(el => el.classList.add('hidden'));
+    });
+
+    function resetFilters() {
+      const search = document.getElementById('tableSearchInput');
+      const kat = document.getElementById('filterKategori');
+      const stat = document.getElementById('filterStatus');
+      if (search) search.value = '';
+      if (kat) kat.value = 'Semua';
+      if (stat) stat.value = 'Semua';
+    }
+
+    // Interactive button ripple/toast feedback mockup
+    const btnTambah = document.getElementById('btnTambahFasilitas');
+    if (btnTambah) {
+      btnTambah.addEventListener('click', () => {
+        const originalText = btnTambah.innerHTML;
+        btnTambah.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">progress_activity</span><span>Membuka Form...</span>';
+        setTimeout(() => {
+          btnTambah.innerHTML = originalText;
+        }, 600);
+      });
+    }
+
+    const btnRefresh = document.getElementById('btnRefresh');
+    if (btnRefresh) {
+      btnRefresh.addEventListener('click', () => {
+        const icon = btnRefresh.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.classList.add('animate-spin');
+          setTimeout(() => icon.classList.remove('animate-spin'), 600);
+        }
+      });
+    }
+  </script>
+</div></main></div></body></html>
