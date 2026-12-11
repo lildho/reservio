@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  # The Supabase anon key is a public, browser-facing key by design: Next.js
+  # inlines every NEXT_PUBLIC_* variable into the client bundle, and data access
+  # is protected by Supabase Row Level Security. Exclude only this key from
+  # Netlify's secrets scanning so the build doesn't fail on the expected
+  # occurrence in .next/static. Real secrets (e.g. a service role key) must
+  # never use the NEXT_PUBLIC_ prefix and stay covered by the scanner.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SUPABASE_ANON_KEY"
